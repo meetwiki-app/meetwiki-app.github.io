@@ -3,9 +3,9 @@ title: "会脉 隐私政策"
 lang: zh-Hans
 ---
 
-[English](/meetwiki/) · [简体中文](/meetwiki/zh-hans/) · [繁體中文](/meetwiki/zh-hant/)
+[English](/) · [简体中文](/zh-hans/) · [繁體中文](/zh-hant/)
 
-[技术支持](/meetwiki/zh-hans/) · [隐私政策](/meetwiki/zh-hans/privacy/) · [服务条款](/meetwiki/zh-hans/terms/)
+[技术支持](/zh-hans/) · [隐私政策](/zh-hans/privacy/) · [服务条款](/zh-hans/terms/)
 
 # 会脉隐私政策
 
