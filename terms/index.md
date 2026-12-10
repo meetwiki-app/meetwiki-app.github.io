@@ -3,9 +3,9 @@ title: "MeetWiki Terms of Use"
 lang: en
 ---
 
-[English](/meetwiki/) · [简体中文](/meetwiki/zh-hans/) · [繁體中文](/meetwiki/zh-hant/)
+[English](/) · [简体中文](/zh-hans/) · [繁體中文](/zh-hant/)
 
-[Support](/meetwiki/) · [Privacy Policy](/meetwiki/privacy/) · [Terms of Use](/meetwiki/terms/)
+[Support](/) · [Privacy Policy](/privacy/) · [Terms of Use](/terms/)
 
 # MeetWiki Terms of Use
 
