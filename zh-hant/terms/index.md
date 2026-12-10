@@ -9,7 +9,7 @@ lang: zh-Hant
 
 # 會脈服務條款
 
-生效日期：2026 年 12 月 10 日　開發者：MeetWiki　聯絡方式：meetwiki.app@outlook.com
+生效日期：2026 年 12 月 10 日　開發者：Xiaoliang Liu　聯絡方式：meetwiki.app@outlook.com
 
 使用會脈（MeetWiki）即表示你同意以下條款。透過 App Store 取得的 App 同時受 Apple《授權應用程式終端使用者授權協議》約束；兩者不一致時，以對你較有利的強制性規定為準。
 

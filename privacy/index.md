@@ -10,7 +10,7 @@ lang: en
 # MeetWiki Privacy Policy
 
 Effective date: December 10, 2026
-Developer: MeetWiki
+Developer: Xiaoliang Liu
 Contact: meetwiki.app@outlook.com
 
 MeetWiki is an app that records meetings on your Mac, transcribes them and turns them into notes. This policy explains what content MeetWiki handles and where it goes.
