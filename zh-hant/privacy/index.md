@@ -5,7 +5,7 @@ lang: zh-Hant
 
 [English](/) · [简体中文](/zh-hans/) · [繁體中文](/zh-hant/)
 
-[技術支援](/zh-hant/) · [隱私權政策](/zh-hant/privacy/) · [服務條款](/zh-hant/terms/)
+[會脈](/zh-hant/) · [技術支援](/zh-hant/support/) · [隱私權政策](/zh-hant/privacy/) · [服務條款](/zh-hant/terms/)
 
 # 會脈隱私權政策
 

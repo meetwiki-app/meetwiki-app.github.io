@@ -5,7 +5,7 @@ lang: zh-Hans
 
 [English](/) · [简体中文](/zh-hans/) · [繁體中文](/zh-hant/)
 
-[技术支持](/zh-hans/) · [隐私政策](/zh-hans/privacy/) · [服务条款](/zh-hans/terms/)
+[会脉](/zh-hans/) · [技术支持](/zh-hans/support/) · [隐私政策](/zh-hans/privacy/) · [服务条款](/zh-hans/terms/)
 
 # 会脉隐私政策
 

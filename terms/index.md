@@ -5,7 +5,7 @@ lang: en
 
 [English](/) · [简体中文](/zh-hans/) · [繁體中文](/zh-hant/)
 
-[Support](/) · [Privacy Policy](/privacy/) · [Terms of Use](/terms/)
+[MeetWiki](/) · [Support](/support/) · [Privacy Policy](/privacy/) · [Terms of Use](/terms/)
 
 # MeetWiki Terms of Use
 
