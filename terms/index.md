@@ -9,7 +9,7 @@ lang: en
 
 # MeetWiki Terms of Use
 
-Effective date: December 10, 2026   Developer: Xiaoliang Liu   Contact: meetwiki.app@outlook.com
+Effective date: December 10, 2026   Developer: Leon Liu   Contact: meetwiki.app@outlook.com
 
 By using MeetWiki you agree to these terms. Apps obtained from the App Store are also subject to Apple's Licensed Application End User License Agreement; where the two differ, the mandatory provisions more favorable to you apply.
 

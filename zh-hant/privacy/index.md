@@ -10,7 +10,7 @@ lang: zh-Hant
 # 會脈隱私權政策
 
 生效日期：2026 年 12 月 10 日
-開發者：Xiaoliang Liu
+開發者：Leon Liu
 聯絡方式：meetwiki.app@outlook.com
 
 會脈（MeetWiki）是一款在你的 Mac 上記錄會議、轉成文字並整理成會議紀錄的 App。本政策說明會脈會接觸到哪些內容，以及這些內容會傳送到哪裡。

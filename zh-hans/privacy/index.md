@@ -10,7 +10,7 @@ lang: zh-Hans
 # 会脉隐私政策
 
 生效日期：2026 年 12 月 10 日
-开发者：Xiaoliang Liu
+开发者：Leon Liu
 联系方式：meetwiki.app@outlook.com
 
 会脉（MeetWiki）是一款在你的 Mac 上记录会议、转成文字并整理成纪要的应用。这份政策说明会脉会接触到哪些内容、这些内容去了哪里。

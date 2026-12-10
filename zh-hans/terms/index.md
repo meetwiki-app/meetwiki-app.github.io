@@ -9,7 +9,7 @@ lang: zh-Hans
 
 # 会脉服务条款
 
-生效日期：2026 年 12 月 10 日　开发者：Xiaoliang Liu　联系方式：meetwiki.app@outlook.com
+生效日期：2026 年 12 月 10 日　开发者：Leon Liu　联系方式：meetwiki.app@outlook.com
 
 使用会脉（MeetWiki）即表示你同意以下条款。通过 App Store 获得的应用同时受 Apple 的《许可应用程序最终用户许可协议》约束；两者不一致时，以对你更有利的强制性规定为准。
 
