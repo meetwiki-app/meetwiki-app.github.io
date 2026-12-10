@@ -3,9 +3,9 @@ title: "會脈 技術支援"
 lang: zh-Hant
 ---
 
-[English](/meetwiki/) · [简体中文](/meetwiki/zh-hans/) · [繁體中文](/meetwiki/zh-hant/)
+[English](/) · [简体中文](/zh-hans/) · [繁體中文](/zh-hant/)
 
-[技術支援](/meetwiki/zh-hant/) · [隱私權政策](/meetwiki/zh-hant/privacy/) · [服務條款](/meetwiki/zh-hant/terms/)
+[技術支援](/zh-hant/) · [隱私權政策](/zh-hant/privacy/) · [服務條款](/zh-hant/terms/)
 
 # 會脈 — 技術支援
 
