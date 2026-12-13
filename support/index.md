@@ -11,15 +11,29 @@ lang: en
 
 MeetWiki records your meetings on your Mac, writes the notes, and builds your own meeting wiki.
 
-Requires macOS 26 or later and a Mac with Apple silicon.
+Requires macOS 26 or later and a Mac with Apple silicon. On iPhone and iPad, MeetWiki requires iOS 26 or iPadOS 26 or later.
 
 ## Contact
 
 Email **[meetwiki.app@outlook.com](mailto:meetwiki.app@outlook.com)**. We usually reply within two business days.
 
-Please include your macOS version, your Mac model, and what you did before the problem. Don't send meeting recordings or notes unless you want us to see them.
+Please include your macOS version, your Mac model, and what you did before the problem. Don't send meeting recordings or notes unless you want us to see them. On iPhone or iPad, include the iOS or iPadOS version and the device model instead.
 
 In the app, Help > MeetWiki Help has guides for recording, screenshots, AI models and more.
+
+## iPhone and iPad
+
+### Recording an online meeting
+Tap “+” > “Online Meeting” and follow the guide: tap the broadcast button, choose “MeetWiki”, turn on the microphone, then tap “Start Broadcast” and switch to the meeting app. Only sound is saved, never the screen. When the meeting ends, tap the red indicator at the top of the screen to stop. The meeting then appears in the Meetings list and is transcribed. Only one screen broadcast can run at a time, so MeetWiki can't record while you share your screen in the meeting app.
+
+### Getting meetings from iPhone onto the Mac
+With Settings > To Mac > “Send to Mac via iCloud After Notes Are Generated” on, each meeting is put into iCloud Drive › MeetWiki › From iPhone once its notes are done. Sign in to iCloud and turn on iCloud Drive on both devices; MeetWiki on the Mac imports from that folder. It goes only through your own iCloud.
+
+### Allowing or turning off a permission
+Settings > Permissions lists each one and what it is for. Each is asked only the first time you use the feature. You can change any of them later in the iOS Settings app under MeetWiki.
+
+### Using Apple's model
+“Use Apple's Model, Free” needs a device and region where Apple Intelligence is available. If it isn't offered, choose “Connect My Own Account” and connect a model service instead.
 
 ## Common questions
 
