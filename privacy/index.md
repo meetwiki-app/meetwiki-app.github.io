@@ -75,7 +75,7 @@ This policy also covers MeetWiki for iPhone and iPad. Where it says “your Mac�
 | Feature | What MeetWiki does | Where the content goes |
 |---|---|---|
 | Microphone and speech recognition | Records meetings and turns speech into text with the speech recognition built into iOS | Stays on the device |
-| Online meetings (screen broadcast) | After you choose “MeetWiki” and tap “Start Broadcast”, the broadcast extension saves only sound: other apps' audio and your microphone. It never saves what is on the screen. iOS shows the red recording indicator the whole time | Audio files in MeetWiki's own storage on the device, transcribed there |
+| Online meetings (screen broadcast) | After you choose “MeetWiki” and tap “Start Broadcast”, the broadcast extension saves other apps' audio and your microphone, plus a small screenshot about every 30 seconds when the screen changes. If you turn on “Record Screen Video”, it also saves the screen as video. iOS shows the red recording indicator the whole time | Audio, screenshots and video in MeetWiki's own storage on the device; transcribed and the screenshot text read there |
 | Camera | Scans a whiteboard, slides or paper; the text is recognized on the device | Stays on the device |
 | Photos | Only the photos and screenshots you pick in the system photo picker are read; the text is recognized on the device. MeetWiki has no access to the rest of your library | Stays on the device |
 | Calendar | Read only: lists upcoming meetings and fills in the title and attendees | Stays on the device |
@@ -91,7 +91,7 @@ This policy also covers MeetWiki for iPhone and iPad. Where it says “your Mac�
 
 **Your own model service.** If you choose “Connect My Own Account”, the text listed above under “Content that leaves your Mac” goes straight to the provider you connected, with your key, after you agree on a screen that names the provider. With OpenRouter you sign in on openrouter.ai and it returns your key; the key is kept in the Keychain on the device. There is no setting for figures on iPhone and iPad: when the model supports images, figures in documents you import (up to 8 per document) are sent along. Meeting audio, photos and screenshots are never sent.
 
-**Downloads.** “Remember Voices” downloads its voiceprint model the first time you use it. When you import a web link, MeetWiki downloads that page. Neither uploads any of your content.
+**Downloads.** “Remember Voices” downloads its voiceprint model the first time you use it, from MeetWiki's own GitHub page (github.com/meetwiki-app/models), or from hf-mirror.com if that can't be reached. When you import a web link, MeetWiki downloads that page. Neither uploads any of your content.
 
 ## What MeetWiki does not do
 

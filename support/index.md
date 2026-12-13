@@ -24,7 +24,7 @@ In the app, Help > MeetWiki Help has guides for recording, screenshots, AI model
 ## iPhone and iPad
 
 ### Recording an online meeting
-Tap “+” > “Online Meeting” and follow the guide: tap the broadcast button, choose “MeetWiki”, turn on the microphone, then tap “Start Broadcast” and switch to the meeting app. Only sound is saved, never the screen. When the meeting ends, tap the red indicator at the top of the screen to stop. The meeting then appears in the Meetings list and is transcribed. Only one screen broadcast can run at a time, so MeetWiki can't record while you share your screen in the meeting app.
+Tap “+” > “Online Meeting” and follow the guide: tap the broadcast button, choose “MeetWiki”, turn on the microphone, then tap “Start Broadcast” and switch to the meeting app. MeetWiki saves the sound and a screenshot when the screen changes (turn on “Record Screen Video” to save video too). When the meeting ends, tap the red indicator at the top of the screen to stop. The meeting then appears in the Meetings list and is transcribed. Only one screen broadcast can run at a time, so MeetWiki can't record while you share your screen in the meeting app.
 
 ### Getting meetings from iPhone onto the Mac
 With Settings > To Mac > “Send to Mac via iCloud After Notes Are Generated” on, each meeting is put into iCloud Drive › MeetWiki › From iPhone once its notes are done. Sign in to iCloud and turn on iCloud Drive on both devices; MeetWiki on the Mac imports from that folder. It goes only through your own iCloud.
