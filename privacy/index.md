@@ -9,7 +9,7 @@ lang: en
 
 # MeetWiki Privacy Policy
 
-Effective date: December 13, 2026
+Effective date: December 19, 2026
 Developer: Leon Liu
 Contact: meetwiki.app@outlook.com
 
@@ -70,28 +70,35 @@ To check whether a model supports images, MeetWiki sends one small built-in test
 
 ## On iPhone and iPad
 
-This policy also covers MeetWiki for iPhone and iPad. Where it says “your Mac”, read “your iPhone or iPad”. As on the Mac, recordings, photos and everything else are processed on the device, and the developer collects none of it. The differences are below.
+This policy also covers MeetWiki for iPhone and iPad. Where it says “your Mac”, read “your iPhone or iPad”. The rules are the same as on the Mac: no MeetWiki account, no MeetWiki server, and no analytics, ads or tracking. The developer collects none of your content and cannot see it. The differences are below.
+
+### What stays on your iPhone or iPad
 
 | Feature | What MeetWiki does | Where the content goes |
 |---|---|---|
-| Microphone and speech recognition | Records meetings and turns speech into text with the speech recognition built into iOS | Stays on the device |
-| Online meetings (screen broadcast) | After you choose “MeetWiki” and tap “Start Broadcast”, the broadcast extension saves other apps' audio and your microphone, plus a small screenshot about every 30 seconds when the screen changes. If you turn on “Record Screen Video”, it also saves the screen as video. iOS shows the red recording indicator the whole time | Audio, screenshots and video in MeetWiki's own storage on the device; transcribed and the screenshot text read there |
-| Camera | Scans a whiteboard, slides or paper; the text is recognized on the device | Stays on the device |
-| Photos | Only the photos and screenshots you pick in the system photo picker are read; the text is recognized on the device. MeetWiki has no access to the rest of your library | Stays on the device |
-| Calendar | Read only: lists upcoming meetings and fills in the title and attendees | Stays on the device |
-| Reminders | Only when you tap “Send to Reminders”: adds those to-dos to Reminders. MeetWiki does not read or change your other reminders | The Reminders app on your device (and your own iCloud, if you sync Reminders) |
-| Notifications | Pre-meeting reminders, scheduled on the device | Stays on the device |
-| Widgets, Live Activities, Control Center and Siri | Show upcoming meetings, to-dos and the recording timer, and start a recording | Shared only between MeetWiki and its own extensions on the device |
-| iCloud exchange folder | “Send to Mac via iCloud After Notes Are Generated” (Settings > To Mac, on by default): when a meeting's notes are done, MeetWiki puts a backup package of that meeting (recording, transcript, notes and to-dos) into iCloud Drive › MeetWiki › From iPhone, so that MeetWiki on your Mac can import it | Your own iCloud Drive, stored by Apple under its iCloud terms. The developer cannot access it. Turn the switch off to stop |
-| Folder sync | If you choose a folder (for example one in iCloud Drive), new files in it are added to your inbox when you open MeetWiki | Read from the folder you chose |
+| Microphone and speech recognition | Records in-person meetings and turns speech into text with the speech recognition built into iOS, on the device; speakers are told apart on the device too | Stays on the device |
+| Videos & Classes | After you start screen recording, MeetWiki records the picture and sound of what is playing on this device, and keeps a screenshot about every 30 seconds when the picture changes. The sound is transcribed and the screenshot text is read on the device. iOS shows its recording indicator the whole time. Sound from calls in calling and video-meeting apps is not passed to screen recording by iOS, so it can't be recorded | Stays on the device |
+| Camera | Takes photos of a whiteboard, slides or paper. During a recording it can take one at intervals and keeps it only when the picture changes. Text is recognized on the device | Stays on the device |
+| Photos | Reads only the photos and videos you pick in the system photo picker. Imported videos are transcribed, and a frame is read about every 30 seconds, on the device. MeetWiki does not read the rest of your library | Stays on the device |
+| Calendar | Read only: lists upcoming meetings with their title and attendees | Stays on the device |
+| Reminders | Only when you tap “Send to Reminders”: adds those to-dos. MeetWiki does not read or change your other reminders | Reminders on your device (and your own iCloud, if you sync Reminders) |
+| Notifications and Live Activities | Pre-meeting reminders, and while recording, the timer and the latest transcribed line on the Lock Screen | Stays on the device |
+| Keys for AI services | The key for your own AI service account | The Keychain on the device |
 
-**Location.** MeetWiki for iPhone and iPad does not request your location in this version.
+### What leaves your device, only when you choose it
 
-**Apple's model.** If you choose “Use Apple's Model, Free”, the text of your meetings is processed by Apple's model on the device or, where available, in Apple's Private Cloud Compute, under Apple's privacy terms. It does not reach the developer. No consent screen or account is needed.
+| Feature | What MeetWiki does | Where the content goes |
+|---|---|---|
+| AI service | When you generate notes, organize a document or ask a question, the text listed above under “Content that leaves your Mac” is sent to the service you chose: transcripts, text read from screenshots and photos, and document text. The recordings, videos and photos themselves are not sent. With Apple Intelligence (On-Device), it is processed on the device. With Apple Intelligence (Cloud), offered on systems that support it, it is processed by Apple's Private Cloud Compute under Apple's privacy terms. With your own provider account (for example OpenRouter), you first agree on a screen that names the provider; the text then goes straight to that provider with your key, under its terms, and never through the developer. One exception: when you import a web page and your model can read images, the pictures in that page (up to 8) are sent to it so it can describe diagrams; a small built-in test image is sent once to check whether the model can read images. There is no switch for this on iPhone and iPad. Apple Intelligence does not read images | The service you chose |
+| iCloud Sync | Off until you turn it on. Syncs between your devices through your own private iCloud database. By default only text syncs (meetings, transcripts, notes, to-dos, wiki, tags and knowledge base) plus the original files of imported documents and their text. Recordings, videos, and screenshots and photos each have their own switch, all off by default; you can also upload one meeting's media on its own. Turning a switch off keeps files already in iCloud unless you choose to delete them. Settings > iCloud Sync can delete all MeetWiki data from your iCloud | Your own iCloud. The developer cannot access it |
+| Exchange folder for the Mac | “Send to Mac via iCloud After Notes Are Generated” (Settings > Files & Mac, on by default): after a meeting's notes are done, a package of that meeting is put into iCloud Drive › MeetWiki › From iPhone for MeetWiki on your Mac. By default it holds text and the original files of documents only; “Include recordings, video and screenshots” is off by default | Your own iCloud Drive |
+| Markdown Mirror | Off until you turn it on: writes a Markdown copy of your wiki to your iCloud Drive | Your own iCloud Drive |
+| Share and export | When you tap Share or Export, the file goes to the app or place you pick in the system share sheet. To share a screen video with sound, MeetWiki first combines it with the meeting recording into a temporary file on the device and deletes it afterwards | The app you pick |
+| Downloads | The first time you use live speaker detection or “Remember Voices”, the model is downloaded from MeetWiki's GitHub page (github.com/meetwiki-app/models), or from hf-mirror.com if that can't be reached. When you import a web link, MeetWiki downloads that page. Nothing of yours is uploaded | Nothing is uploaded |
 
-**Your own model service.** If you choose “Connect My Own Account”, the text listed above under “Content that leaves your Mac” goes straight to the provider you connected, with your key, after you agree on a screen that names the provider. With OpenRouter you sign in on openrouter.ai and it returns your key; the key is kept in the Keychain on the device. There is no setting for figures on iPhone and iPad: when the model supports images, figures in documents you import (up to 8 per document) are sent along. Meeting audio, photos and screenshots are never sent.
+**Location.** MeetWiki for iPhone and iPad does not ask for your location in this version.
 
-**Downloads.** “Remember Voices” downloads its voiceprint model the first time you use it, from MeetWiki's own GitHub page (github.com/meetwiki-app/models), or from hf-mirror.com if that can't be reached. When you import a web link, MeetWiki downloads that page. Neither uploads any of your content.
+**Deleting your data.** Deleting the app removes everything stored on the device. Data you synced stays in your own iCloud until you delete it in Settings > iCloud Sync or in your iCloud settings.
 
 ## What MeetWiki does not do
 
