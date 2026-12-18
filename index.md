@@ -15,6 +15,8 @@ Your meetings, notes and documents become a private wiki you can ask. Transcribe
 
 *Coming soon to the Mac App Store*
 
+[Also for iPhone and iPad →](/ios/)
+
 <video src="/assets/MeetWiki-preview1-en-web.mp4" controls muted playsinline preload="metadata" poster="/assets/en/03-ask.jpg" style="width:100%;border-radius:12px"></video>
 
 MeetWiki turns your meetings, notes and documents into a private wiki you can ask questions. Recording and transcription run on your Mac.

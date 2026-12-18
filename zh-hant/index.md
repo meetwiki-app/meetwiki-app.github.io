@@ -15,6 +15,8 @@ lang: zh-Hant
 
 *即將登上 Mac App Store*
 
+[也有 iPhone 和 iPad 版 →](/zh-hant/ios/)
+
 <video src="/assets/MeetWiki-preview1-hant-web.mp4" controls muted playsinline preload="metadata" poster="/assets/hant/03-ask.jpg" style="width:100%;border-radius:12px"></video>
 
 會脈把你的會議、筆記和檔案，變成一個只屬於你、可以隨時提問的 Wiki。錄音和轉寫都在你的 Mac 上完成。

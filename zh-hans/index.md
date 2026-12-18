@@ -15,6 +15,8 @@ lang: zh-Hans
 
 *即将登陆 Mac App Store*
 
+[也有 iPhone 和 iPad 版 →](/zh-hans/ios/)
+
 <video src="/assets/MeetWiki-preview1-hans-web.mp4" controls muted playsinline preload="metadata" poster="/assets/hans/03-ask.jpg" style="width:100%;border-radius:12px"></video>
 
 会脉把你的会议、笔记和文件，变成一个只属于你、可以随时提问的 Wiki。录音和转写都在你的 Mac 上完成。
