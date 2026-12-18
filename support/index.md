@@ -23,17 +23,20 @@ In the app, Help > MeetWiki Help has guides for recording, screenshots, AI model
 
 ## iPhone and iPad
 
-### Recording an online meeting
-Tap “+” > “Online Meeting” and follow the guide: tap the broadcast button, choose “MeetWiki”, turn on the microphone, then tap “Start Broadcast” and switch to the meeting app. MeetWiki saves the sound and a screenshot when the screen changes (turn on “Record Screen Video” to save video too). When the meeting ends, tap the red indicator at the top of the screen to stop. The meeting then appears in the Meetings list and is transcribed. Only one screen broadcast can run at a time, so MeetWiki can't record while you share your screen in the meeting app.
+### Recording a video or an online class
+Tap “+” > “Videos & Classes”, then “Start Recording”, and confirm the screen recording iOS asks for. Switch to the video or class. MeetWiki records the picture and sound, and keeps a screenshot about every 30 seconds when the picture changes. Stop from MeetWiki or from the recording indicator at the top of the screen; the recording then appears in Meetings and is transcribed. Sound from calls in calling and video-meeting apps can't be recorded, only the picture and alert sounds. To record a call's sound, start an “In-Person Meeting” on another device.
+
+### Syncing between iPhone and iPad
+Turn on Settings > iCloud Sync on both devices, signed in to the same Apple Account. Text syncs by default. Recordings, videos, and screenshots and photos each have their own switch there, all off by default.
 
 ### Getting meetings from iPhone onto the Mac
-With Settings > To Mac > “Send to Mac via iCloud After Notes Are Generated” on, each meeting is put into iCloud Drive › MeetWiki › From iPhone once its notes are done. Sign in to iCloud and turn on iCloud Drive on both devices; MeetWiki on the Mac imports from that folder. It goes only through your own iCloud.
+With Settings > Files & Mac > “Send to Mac via iCloud After Notes Are Generated” on (the default), each meeting is put into iCloud Drive › MeetWiki › From iPhone once its notes are done. Turn on iCloud Drive on both devices; MeetWiki on the Mac imports from that folder. By default the package holds text only; turn on “Include recordings, video and screenshots” to add them.
 
 ### Allowing or turning off a permission
 Settings > Permissions lists each one and what it is for. Each is asked only the first time you use the feature. You can change any of them later in the iOS Settings app under MeetWiki.
 
-### Using Apple's model
-“Use Apple's Model, Free” needs a device and region where Apple Intelligence is available. If it isn't offered, choose “Connect My Own Account” and connect a model service instead.
+### Using Apple Intelligence
+On a device where Apple Intelligence is available and turned on, tap “Use Apple Intelligence (No Sign-Up)” on the first screen, or Settings > Model > “Use Apple Intelligence”. If it isn't offered, connect your own AI service (OpenRouter is recommended) in Settings > Model.
 
 ## Common questions
 
