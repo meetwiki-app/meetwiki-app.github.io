@@ -9,11 +9,11 @@ lang: zh-Hans
 
 # 会脉服务条款
 
-生效日期：2026 年 12 月 13 日　开发者：Leon Liu　联系方式：meetwiki.app@outlook.com
+生效日期：2026 年 12 月 19 日　开发者：Leon Liu　联系方式：meetwiki.app@outlook.com
 
 使用会脉（MeetWiki）即表示你同意以下条款。通过 App Store 获得的应用同时受 Apple 的《许可应用程序最终用户许可协议》约束；两者不一致时，以对你更有利的强制性规定为准。
 
-**iPhone 和 iPad。** 本条款同样适用于 iPhone 和 iPad 上的会脉。文中说“你的 Mac”的地方，在 iPhone、iPad 上指这台设备。在 iPhone 和 iPad 上，你也可以不接第三方服务，改用 Apple 的模型：它由 Apple 按 Apple 的条款提供，不向你收费，能不能用取决于你的机型、系统版本和地区，开发者不运营它。会脉放进你 iCloud Drive 给 Mac 的会议，由 Apple 按 iCloud 的条款保存。
+**iPhone 和 iPad。** 本条款同样适用于 iPhone 和 iPad 上的会脉。文中说“你的 Mac”的地方，在 iPhone、iPad 上指这台设备。在 iPhone 和 iPad 上，你也可以不接第三方服务，改用 Apple 智能。它由 Apple 按 Apple 的条款提供；能不能用、云端那一项有没有用量限制，取决于 Apple 和你的机型、系统版本和地区，开发者不运营它。用 iCloud 同步的数据，以及会脉放进你 iCloud 云盘给 Mac 的会议，由 Apple 按 iCloud 的条款保存。
 
 1. **应用做什么。** 会脉在你的 Mac 上录制会议、转成文字、区分发言人，并在你配置了大模型服务后生成纪要、导图、待办和知识库。会脉不自带大模型，也不提供任何在线服务。
 2. **大模型服务由你自己选择和付费。** 你用自己的账号和 API key 连接第三方模型服务，相关费用直接付给服务商。服务商的可用性、价格、内容处理方式和输出质量由服务商负责，适用它的条款和隐私政策。
