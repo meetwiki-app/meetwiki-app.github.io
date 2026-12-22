@@ -13,7 +13,7 @@ lang: zh-Hans
 
 会议、笔记和文件，汇成你自己能提问的 Wiki，每个回答都注明出处。录音在这台 Mac 上转成文字，会议撞车时最多同时记三场。
 
-*即将登陆 Mac App Store*
+**[在 Mac App Store 下载](https://apps.apple.com/app/id6845703931?platform=mac)**
 
 [也有 iPhone 和 iPad 版 →](/zh-hans/ios/)
 

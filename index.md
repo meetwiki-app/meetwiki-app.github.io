@@ -13,7 +13,7 @@ lang: en
 
 Your meetings, notes and documents become a private wiki you can ask. Transcribed on your Mac, even three meetings at once. Every answer shows its source.
 
-*Coming soon to the Mac App Store*
+**[Download on the Mac App Store](https://apps.apple.com/app/id6845703931?platform=mac)**
 
 [Also for iPhone and iPad →](/ios/)
 

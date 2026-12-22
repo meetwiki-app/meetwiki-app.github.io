@@ -13,7 +13,7 @@ lang: zh-Hant
 
 會議、筆記和檔案，匯成你自己能提問的 Wiki，每個回答都註明出處。錄音在這台 Mac 上轉成逐字稿，會議撞期時最多同時記三場。
 
-*即將登上 Mac App Store*
+**[在 Mac App Store 下載](https://apps.apple.com/app/id6845703931?platform=mac)**
 
 [也有 iPhone 和 iPad 版 →](/zh-hant/ios/)
 
