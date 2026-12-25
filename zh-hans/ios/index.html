@@ -2,70 +2,86 @@
 <html lang="zh-Hans">
 <head>
 <meta charset="utf-8">
+<script src="/assets/site/lang.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
-
 <title>会脉 iPhone 和 iPad 版</title>
 <meta name="description" content="开会、上课、看视频，在 iPhone 或 iPad 上录下来、转成文字，AI 只读文字稿、不读录音。整理成你自己的 Wiki，模型你自己选，买一次。">
+<meta property="og:title" content="会脉 iPhone 和 iPad 版">
+<meta property="og:description" content="开会、上课、看视频，在 iPhone 或 iPad 上录下来、转成文字，AI 只读文字稿、不读录音。整理成你自己的 Wiki，模型你自己选，买一次。">
+<link rel="canonical" href="https://meetwiki-app.github.io/zh-hans/ios/">
 <link rel="alternate" hreflang="en" href="https://meetwiki-app.github.io/ios/">
 <link rel="alternate" hreflang="zh-Hans" href="https://meetwiki-app.github.io/zh-hans/ios/">
 <link rel="alternate" hreflang="zh-Hant" href="https://meetwiki-app.github.io/zh-hant/ios/">
-<link rel="stylesheet" href="/assets/ios/ios.css">
+<link rel="alternate" hreflang="ja" href="https://meetwiki-app.github.io/ja/ios/">
+<link rel="alternate" hreflang="ko" href="https://meetwiki-app.github.io/ko/ios/">
+<link rel="alternate" hreflang="es" href="https://meetwiki-app.github.io/es/ios/">
+<link rel="alternate" hreflang="pt-BR" href="https://meetwiki-app.github.io/pt-br/ios/">
+<link rel="alternate" hreflang="fr" href="https://meetwiki-app.github.io/fr/ios/">
+<link rel="alternate" hreflang="x-default" href="https://meetwiki-app.github.io/ios/">
+<link rel="icon" type="image/png" href="/assets/site/icon.png">
+<link rel="stylesheet" href="/assets/site/site.css">
 </head>
-<body>
+<body class="ios">
+<svg class="sprite" aria-hidden="true"><symbol id="i-wave" viewBox="0 0 24 24"><path d="M3 10.5v3M7 7v10M11 3.5v17M15 8v8M19 5.5v13M22 11v2"/></symbol><symbol id="i-tune" viewBox="0 0 24 24"><path d="M3 8h9M18 8h3M3 16h3M12 16h9"/><circle cx="15" cy="8" r="2.8"/><circle cx="9" cy="16" r="2.8"/></symbol><symbol id="i-tag" viewBox="0 0 24 24"><path d="M12.6 3.5h6.4a1.5 1.5 0 0 1 1.5 1.5v6.4a2 2 0 0 1-.6 1.4l-7 7a2 2 0 0 1-2.8 0l-5.9-5.9a2 2 0 0 1 0-2.8l7-7a2 2 0 0 1 1.4-.6z"/><circle cx="16" cy="8" r="1.3"/></symbol><symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6.8c-2-1.6-4.9-2.3-8.5-2.3v13.2c3.6 0 6.5.6 8.5 2.2 2-1.6 4.9-2.2 8.5-2.2V4.5c-3.6 0-6.5.7-8.5 2.3zM12 6.8v13.1"/></symbol><symbol id="i-graph" viewBox="0 0 24 24"><path d="M7.2 15.6l3.6-7.4M13.7 7.9l3.4 6M8.4 17.3l7.7-.6"/><circle cx="6" cy="17.8" r="2.6"/><circle cx="12" cy="5.8" r="2.6"/><circle cx="18.4" cy="16.3" r="2.6"/></symbol><symbol id="i-layers" viewBox="0 0 24 24"><path d="M12 3.2l9 4.6-9 4.6-9-4.6zM3 12.3l9 4.6 9-4.6M3 16.7l9 4.6 9-4.6"/></symbol><symbol id="i-cloud" viewBox="0 0 24 24"><path d="M7 18.8h10.4a4.1 4.1 0 0 0 .7-8.1A6.2 6.2 0 0 0 6.3 9.9 4.5 4.5 0 0 0 7 18.8z"/></symbol><symbol id="i-nobot" viewBox="0 0 24 24"><rect x="5" y="8.5" width="14" height="10.5" rx="3"/><path d="M12 8.5V5M9.5 13.2v1M14.5 13.2v1M3.5 3.5l17 17"/></symbol><symbol id="i-screen" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12.5" rx="2.2"/><path d="M7 8.3h10M7 12h6M12 16.5v4M8.5 20.5h7"/></symbol><symbol id="i-doc" viewBox="0 0 24 24"><path d="M7 3.5h6.5l5 5v10.5a1.5 1.5 0 0 1-1.5 1.5H7A1.5 1.5 0 0 1 5.500 19V5A1.5 1.5 0 0 1 7 3.500zM13.5 3.500v5h5M9 13h6M9 16.500h4"/></symbol><symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.500 11.500a6.500 6.500 0 0 0 13 0M12 18v3"/></symbol><symbol id="i-film" viewBox="0 0 24 24"><rect x="3.500" y="5" width="17" height="14" rx="2.600"/><path d="M10.300 9.300v5.400l4.500-2.700z"/></symbol><symbol id="i-photo" viewBox="0 0 24 24"><rect x="3.500" y="4.500" width="17" height="15" rx="2.600"/><circle cx="9" cy="9.700" r="1.600"/><path d="M4 17.200l4.800-4.300 3.400 3 3.700-3.900 4.400 4.300"/></symbol><symbol id="i-pen" viewBox="0 0 24 24"><path d="M4 20l1-4.300L16.300 4.400a2.100 2.100 0 0 1 3 3L8 18.800zM14.300 6.400l3 3M13 20h7"/></symbol><symbol id="i-laptop" viewBox="0 0 24 24"><rect x="4.800" y="4.500" width="14.400" height="10.500" rx="2"/><path d="M2.500 18.800h19"/></symbol><symbol id="i-people" viewBox="0 0 24 24"><circle cx="9" cy="8.300" r="3.300"/><path d="M2.800 19.500c.4-3.600 2.800-5.600 6.200-5.600s5.800 2 6.200 5.600M15.600 5.300a3.300 3.300 0 0 1 0 6M17.600 14.300c2 .8 3.300 2.500 3.600 5.200"/></symbol><symbol id="i-days" viewBox="0 0 24 24"><rect x="3.500" y="5" width="17" height="15.500" rx="2.600"/><path d="M3.500 10h17M8 3v4M16 3v4M8 14h3M13 17h3"/></symbol><symbol id="i-chat" viewBox="0 0 24 24"><path d="M6.500 4.500h11a3 3 0 0 1 3 3v6a3 3 0 0 1-3 3H11l-4.500 4v-4a3 3 0 0 1-3-3v-6a3 3 0 0 1 3-3zM8 9h8M8 12.300h5"/></symbol><symbol id="i-cap" viewBox="0 0 24 24"><path d="M12 4.800l10 4.700-10 4.700L2 9.500zM6 11.800v4.700c3.500 2.500 8.500 2.500 12 0v-4.700"/></symbol><symbol id="i-lock" viewBox="0 0 24 24"><rect x="4.500" y="10.500" width="15" height="10" rx="2.600"/><path d="M8 10.500V7.500a4 4 0 0 1 8 0v3M12 14.500v2"/></symbol><symbol id="i-check" viewBox="0 0 24 24"><path d="M4.500 12.800l4.700 4.700L19.500 7"/></symbol><symbol id="i-prev" viewBox="0 0 24 24"><path d="M14.500 5.500L8 12l6.500 6.500"/></symbol><symbol id="i-next" viewBox="0 0 24 24"><path d="M9.500 5.500L16 12l-6.500 6.500"/></symbol></svg>
 <header class="top"><div class="wrap">
-<a class="brand" href="/zh-hans/ios/">会脉</a>
-<nav aria-label="Site"><a href="/zh-hans/">Mac</a><a href="/zh-hans/ios/" aria-current="page">iPhone 和 iPad</a><a href="/zh-hans/support/">技术支持</a><a href="/zh-hans/privacy/">隐私政策</a></nav>
-<span class="langs"><a href="/ios/" hreflang="en">English</a> · <a href="/zh-hans/ios/" hreflang="zh-Hans" aria-current=page>简体中文</a> · <a href="/zh-hant/ios/" hreflang="zh-Hant">繁體中文</a></span>
+<a class="brand" href="/zh-hans/ios/"><img src="/assets/site/logo.png" alt="" width="32" height="32">会脉</a>
+<nav aria-label="会脉"><a href="/zh-hans/">Mac</a><a href="/zh-hans/ios/" aria-current="page">iPhone 和 iPad</a><a href="/zh-hans/support/">技术支持</a><a href="/zh-hans/privacy/">隐私政策</a></nav>
+<details class="mw-langs"><summary aria-label="语言: 简体中文"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.6"/><path d="M2.4 10h15.2M10 2.4c2.4 2.2 3.4 4.8 3.4 7.6s-1 5.4-3.4 7.6c-2.4-2.2-3.4-4.8-3.4-7.6s1-5.4 3.4-7.6z"/></svg><span>简体中文</span><svg class="down" viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 3.2 5 6.8l3.5-3.6"/></svg></summary><div class="menu"><a href="/ios/" hreflang="en" lang="en" data-l="en">English</a><a href="/zh-hans/ios/" hreflang="zh-Hans" lang="zh-Hans" data-l="zh-hans" aria-current=page>简体中文</a><a href="/zh-hant/ios/" hreflang="zh-Hant" lang="zh-Hant" data-l="zh-hant">繁體中文</a><a href="/ja/ios/" hreflang="ja" lang="ja" data-l="ja">日本語</a><a href="/ko/ios/" hreflang="ko" lang="ko" data-l="ko">한국어</a><a href="/es/ios/" hreflang="es" lang="es" data-l="es">Español</a><a href="/pt-br/ios/" hreflang="pt-BR" lang="pt-BR" data-l="pt-br">Português (Brasil)</a><a href="/fr/ios/" hreflang="fr" lang="fr" data-l="fr">Français</a></div></details>
 </div></header>
-
 <main>
 <section class="hero"><div class="wrap">
+<img class="logo" src="/assets/site/logo.png" alt="" width="256" height="256">
 <p class="eyebrow">会脉 · iPhone 和 iPad</p>
-<h1>在这里录，在这里转文字，存进你自己的 Wiki。</h1>
-<p class="lead">声音在 iPhone 或 iPad 上转成文字，AI 只读文字稿、不读录音，所以用量低。</p><p class="lead">在支持的设备上，点一下就能用 Apple 智能，不用自己配置；也能接你自己的模型。买一次，没有订阅。</p>
-<a class="soon" href="https://apps.apple.com/app/id6845703931">在 App Store 下载</a>
-<a class="alt" href="/zh-hans/">找 Mac 版？→</a>
-</div></section>
+<h1><span>在这里录，</span><span>在这里转文字，</span><span>存进你自己的 Wiki。</span></h1>
+<p class="lead"><span>声音在 iPhone 或 iPad 上转成文字，</span><span>AI 只读文字稿、不读录音，</span><span>所以用量低。</span></p><p class="lead"><span>在支持的设备上，</span><span>点一下就能用 Apple 智能，</span><span>不用自己配置；</span><span>也能接你自己的模型。</span><span>买一次，</span><span>没有订阅。</span></p>
+<p class="acts"><a class="get" href="https://apps.apple.com/app/id6845703931">在 App Store 下载</a><a href="/zh-hans/">找 Mac 版？⁠→</a></p>
+</div>
+<div class="stage"><img class="line" src="/assets/site/line.svg" alt="" width="1240" height="330"><figure class="pad"><img src="/assets/ios/hans/pad-graph.webp" width="1500" height="1125" alt="人、项目、想法，连成一张图"></figure><figure class="phone"><img src="/assets/ios/hans/03-transcript.webp" width="780" height="1695" alt="在 iPhone 上转文字"></figure></div>
+</section>
 
-<section class="alt-bg"><div class="wrap">
-<h2>为什么是会脉</h2><p class="sub">六件事，每一件都能在 App 里自己看到。</p>
-<div class="points"><div class="point"><div class="n">01</div><h3>在手机上转文字，AI 只读文字稿</h3><p>声音在 iPhone 上转成文字，AI 只读文字稿、不读录音，所以用量低；不按分钟收费。</p></div><div class="point"><div class="n">02</div><h3>模型你自己选</h3><p>在支持的设备上，点一下就能用 Apple 智能，不用自己配置；也能连接你自己的 OpenRouter、OpenAI、Anthropic、Google Gemini、Amazon Bedrock 账号。随时能换。</p></div><div class="point"><div class="n">03</div><h3>买一次，没有订阅</h3><p>录音、转写、导入、导出都免费；AI 纪要每月 20 场会议或资料免费，买一次就不限。</p></div><div class="point"><div class="n">04</div><h3>什么都整理进你的 Wiki</h3><p>会议、网课、文档、录音、视频、照片，自动写好摘要、打上标签，能问，答案有出处。</p></div><div class="point"><div class="n">05</div><h3>知识图谱</h3><p>会脉从会议和资料里找出人、项目、概念，把它们连成一张图。</p></div><div class="point"><div class="n">06</div><h3>用你自己的 iCloud</h3><p>iPhone 和 iPad 用你自己的 iCloud 同步会议和 Wiki；默认只传文字，录音、视频、照片要自己打开。</p></div></div>
+<section class="tint"><div class="wrap">
+<h2><span>为什么是会脉</span></h2><p class="sub"><span>六件事，</span><span>每一件都能在 App 里自己看到。</span></p>
+<div class="points"><div class="point p0"><span class="tile"><svg class="i" aria-hidden="true"><use href="#i-wave"/></svg></span><h3><span>在手机上转文字，</span><span>AI 只读文字稿</span></h3><p>声音在 iPhone 上转成文字，AI 只读文字稿、不读录音，所以用量低；不按分钟收费。</p><div class="shot"><img src="/assets/site/ios-p0-hans.webp" width="1320" height="640" alt="" loading="lazy"></div></div><div class="point p1"><span class="tile"><svg class="i" aria-hidden="true"><use href="#i-tune"/></svg></span><h3><span>模型你自己选</span></h3><p>在支持的设备上，点一下就能用 Apple 智能，不用自己配置；也能连接你自己的 OpenRouter、OpenAI、Anthropic、Google Gemini、Amazon Bedrock 账号。随时能换。</p></div><div class="point p2"><span class="tile"><svg class="i" aria-hidden="true"><use href="#i-tag"/></svg></span><h3><span>买一次，</span><span>没有订阅</span></h3><p>录音、转写、导入、导出都免费；AI 纪要每月 20 场会议或资料免费，买一次就不限。</p></div><div class="point p3"><span class="tile"><svg class="i" aria-hidden="true"><use href="#i-book"/></svg></span><h3><span>什么都整理进你的 Wiki</span></h3><p>会议、网课、文档、录音、视频、照片，自动写好摘要、打上标签，能问，答案有出处。</p><div class="shot"><img src="/assets/site/ios-p3-hans.webp" width="1320" height="640" alt="" loading="lazy"></div></div><div class="point p4"><span class="tile"><svg class="i" aria-hidden="true"><use href="#i-graph"/></svg></span><h3><span>知识图谱</span></h3><p>会脉从会议和资料里找出人、项目、概念，把它们连成一张图。这一项要接 Apple 智能以外的模型。</p></div><div class="point p5"><span class="tile"><svg class="i" aria-hidden="true"><use href="#i-cloud"/></svg></span><h3><span>用你自己的 iCloud</span></h3><p>iPhone 和 iPad 用你自己的 iCloud 同步会议和 Wiki；默认只传文字，录音、视频、照片要自己打开。</p></div></div>
 </div></section>
 
 <section><div class="wrap">
-<h2>为什么只读文字稿，用量低</h2><p class="sub">会脉先在你的设备上把声音变成文字，AI 只读这份文字。</p>
-<div class="tokens"><div class="tk"><b>1 小时</b><span>会议，在 iPhone 上录</span></div><span class="arrow" aria-hidden="true">→</span><div class="tk"><b>约 7,200–9,000 个英文词</b><span>在设备上转成文字</span></div><span class="arrow" aria-hidden="true">→</span><div class="tk on"><b>约 1 万–1.2 万 token</b><span>AI 要读的量</span></div></div>
+<h2><span>为什么只读文字稿，</span><span>用量低</span></h2><p class="sub"><span>会脉先在你的设备上把声音变成文字，</span><span>AI 只读这份文字。</span></p>
+<div class="tokens"><div class="tk"><svg viewBox="0 0 150 56" aria-hidden="true"><rect x="4" y="15.2" width="4" height="25.7" rx="2" fill="currentColor"/><rect x="12" y="7.6" width="4" height="40.8" rx="2" fill="currentColor"/><rect x="20" y="7.7" width="4" height="40.7" rx="2" fill="currentColor"/><rect x="28" y="16.3" width="4" height="23.4" rx="2" fill="currentColor"/><rect x="36" y="20.5" width="4" height="15.0" rx="2" fill="currentColor"/><rect x="44" y="18.3" width="4" height="19.4" rx="2" fill="currentColor"/><rect x="52" y="10.2" width="4" height="35.6" rx="2" fill="currentColor"/><rect x="60" y="3.9" width="4" height="48.2" rx="2" fill="currentColor"/><rect x="68" y="8.0" width="4" height="40.0" rx="2" fill="currentColor"/><rect x="76" y="21.2" width="4" height="13.5" rx="2" fill="currentColor"/><rect x="84" y="15.7" width="4" height="24.7" rx="2" fill="currentColor"/><rect x="92" y="7.9" width="4" height="40.2" rx="2" fill="currentColor"/><rect x="100" y="5.7" width="4" height="44.6" rx="2" fill="currentColor"/><rect x="108" y="9.1" width="4" height="37.8" rx="2" fill="currentColor"/><rect x="116" y="18.7" width="4" height="18.6" rx="2" fill="currentColor"/><rect x="124" y="17.1" width="4" height="21.9" rx="2" fill="currentColor"/><rect x="132" y="12.3" width="4" height="31.4" rx="2" fill="currentColor"/><rect x="140" y="11.0" width="4" height="34.0" rx="2" fill="currentColor"/></svg><b><span>1 小时</span></b><span>会议，在 iPhone 上录</span></div><div class="tk"><svg viewBox="0 0 150 56" aria-hidden="true"><rect x="25" y="4" width="100" height="6" rx="3" fill="currentColor" fill-opacity="1"/><rect x="25" y="17" width="86" height="6" rx="3" fill="currentColor" fill-opacity="0.75"/><rect x="25" y="30" width="96" height="6" rx="3" fill="currentColor" fill-opacity="0.55"/><rect x="25" y="43" width="52" height="6" rx="3" fill="currentColor" fill-opacity="0.35"/></svg><b><span>约 7,200–9,000 个英文词</span></b><span>在设备上转成文字</span></div><div class="tk"><svg viewBox="0 0 150 56" aria-hidden="true"><rect x="48" y="8" width="9" height="9" rx="3" fill="currentColor" fill-opacity="1"/><rect x="63" y="8" width="9" height="9" rx="3" fill="currentColor" fill-opacity="1"/><rect x="78" y="8" width="9" height="9" rx="3" fill="currentColor" fill-opacity="1"/><rect x="93" y="8" width="9" height="9" rx="3" fill="currentColor" fill-opacity="1"/><rect x="48" y="23" width="9" height="9" rx="3" fill="currentColor" fill-opacity="1"/><rect x="63" y="23" width="9" height="9" rx="3" fill="currentColor" fill-opacity="1"/><rect x="78" y="23" width="9" height="9" rx="3" fill="currentColor" fill-opacity="1"/><rect x="93" y="23" width="9" height="9" rx="3" fill="currentColor" fill-opacity="1"/><rect x="48" y="38" width="9" height="9" rx="3" fill="currentColor" fill-opacity="1"/><rect x="63" y="38" width="9" height="9" rx="3" fill="currentColor" fill-opacity="0.3"/><rect x="78" y="38" width="9" height="9" rx="3" fill="currentColor" fill-opacity="0.3"/><rect x="93" y="38" width="9" height="9" rx="3" fill="currentColor" fill-opacity="0.3"/></svg><b><span>约 1 万–1.2 万 token</span></b><span>AI 要读的量</span></div></div>
 <p class="fine">这是英文的大约数。对话一般每分钟 120–150 个词（<a href="https://virtualspeech.com/blog/average-speaking-rate-words-per-minute">VirtualSpeech，引美国国家嗓音与言语中心</a>），100 个 token 约等于 75 个英文词（<a href="https://help.openai.com/en/articles/4936856-what-are-tokens-and-how-to-count-them">OpenAI</a>）。真实数字会随语言、说话人和模型变；中文的换算和英文不一样。投影上识别的字和写出的纪要会再多一点。</p>
 </div></section>
 
-<section class="alt-bg"><div class="wrap">
-<h2>看它们怎么连起来</h2><p class="sub">下面是一张能点的示例图，数据是编的。点一个圆点，或点左边的来源，看会脉从里面找出了什么。</p>
+<section class="tint"><div class="wrap">
+<h2><span>看它们怎么连起来</span></h2><p class="sub"><span>下面是一张能点的示例图，</span><span>数据是编的。</span><span>点一个圆点，</span><span>或点一个来源，</span><span>看会脉从里面找出了什么。</span></p>
 <div id="mw-graph" class="graph-demo" data-lang="hans"><noscript>图谱演示要打开 JavaScript。</noscript></div>
 <p class="graph-note">在 App 里：Wiki › 图谱。圆点是条目：从你的会议和资料里找出的人物、组织、项目、产品、概念。点一个，相连的亮起来；打开条目，就看到它出自哪几场会、哪几份资料。</p>
 </div></section>
 
 <section><div class="wrap">
-<h2>你已有的东西，也整理进来</h2><p class="sub">在 Wiki 点“+”。识字和转文字在设备上做；摘要用你选的模型。</p>
-<div class="rows"><div class="row"><div class="ic" aria-hidden="true">📄</div><div><h3>文档和网页</h3><p>PDF、Word、Excel、PPT 和网页链接：读出文字，写好摘要、打上标签，放进 Wiki。</p></div></div><div class="row"><div class="ic" aria-hidden="true">🎙</div><div><h3>录音</h3><p>转成文字，分清谁在说话。</p></div></div><div class="row"><div class="ic" aria-hidden="true">🎬</div><div><h3>视频</h3><p>声音转文字；画面每 30 秒取一张，没变的跳过，识别上面的字；再写摘要、打标签。</p></div></div><div class="row"><div class="ic" aria-hidden="true">🖼</div><div><h3>照片</h3><p>在设备上识字、自动打标签。</p></div></div></div>
+<h2><span>你已有的东西，</span><span>也整理进来</span></h2><p class="sub"><span>在 Wiki 点“+”。</span><span>识字和转文字在设备上做；</span><span>摘要用你选的模型。</span></p>
+<div class="rows n4"><div class="row"><span class="tile"><svg class="i" aria-hidden="true"><use href="#i-doc"/></svg></span><div><h3>文档和网页</h3><p>PDF、Word、Excel、PPT 和网页链接：读出文字，写好摘要、打上标签，放进 Wiki。</p></div></div><div class="row"><span class="tile"><svg class="i" aria-hidden="true"><use href="#i-mic"/></svg></span><div><h3>录音</h3><p>转成文字，分清谁在说话。</p></div></div><div class="row"><span class="tile"><svg class="i" aria-hidden="true"><use href="#i-film"/></svg></span><div><h3>视频</h3><p>声音转文字；画面每 30 秒取一张，没变的跳过，识别上面的字；再写摘要、打标签。</p></div></div><div class="row"><span class="tile"><svg class="i" aria-hidden="true"><use href="#i-photo"/></svg></span><div><h3>照片</h3><p>在设备上识字、自动打标签。</p></div></div></div>
 </div></section>
 
-<section class="alt-bg"><div class="wrap">
-<h2>想录的都能录</h2>
-<div class="rows"><div class="row"><div class="ic" aria-hidden="true">👥</div><div><h3>现场开会</h3><p>把 iPhone 或 iPad 放在桌上，点“录音”。打开摄像头，白板或投影一变就留一张。</p></div></div><div class="row"><div class="ic" aria-hidden="true">▶️</div><div><h3>视频与网课</h3><p>录下设备上播放的视频和网课，每 30 秒一张截图。通话和视频会议 App 通话时的声音录不到，只有画面。</p></div></div><div class="row"><div class="ic" aria-hidden="true">💬</div><div><h3>随便问，答案有出处</h3><p>“我们答应了这个客户哪些事？”每个回答都列出出处，点开就到那一秒、那一页。</p></div></div></div>
+<section class="tint"><div class="wrap">
+<h2><span>想录的都能录</span></h2>
+<div class="rows n3"><div class="row"><span class="tile"><svg class="i" aria-hidden="true"><use href="#i-people"/></svg></span><div><h3>现场开会</h3><p>把 iPhone 或 iPad 放在桌上，点“录音”。打开摄像头，白板或投影一变就留一张。</p></div></div><div class="row"><span class="tile"><svg class="i" aria-hidden="true"><use href="#i-film"/></svg></span><div><h3>视频与网课</h3><p>录下设备上播放的视频和网课，每 30 秒一张截图。通话和视频会议 App 通话时的声音录不到，只有画面。</p></div></div><div class="row"><span class="tile"><svg class="i" aria-hidden="true"><use href="#i-chat"/></svg></span><div><h3>随便问，答案有出处</h3><p>“我们答应了这个客户哪些事？”每个回答都列出出处，点开就到那一秒、那一页。</p></div></div></div>
 </div></section>
 
-<section><div class="wrap"><h2>App 里的样子</h2><div class="shots"><figure><img src="/assets/ios/shots/03-transcript-zh-hans.jpg" alt="在 iPhone 上转文字" loading="lazy" width="1100" height="2390"><figcaption>在 iPhone 上转文字</figcaption></figure><figure><img src="/assets/ios/shots/02-summary-zh-hans.jpg" alt="纪要和待办，自动写好" loading="lazy" width="1100" height="2390"><figcaption>纪要和待办，自动写好</figcaption></figure><figure><img src="/assets/ios/shots/04-wiki-zh-hans.jpg" alt="全都进你自己的 Wiki" loading="lazy" width="1100" height="2390"><figcaption>全都进你自己的 Wiki</figcaption></figure><figure><img src="/assets/ios/shots/09-graph-zh-hans.jpg" alt="人、项目、想法，连成一张图" loading="lazy" width="1100" height="2390"><figcaption>人、项目、想法，连成一张图</figcaption></figure><figure><img src="/assets/ios/shots/07-ask-zh-hans.jpg" alt="随便问，答案有出处" loading="lazy" width="1100" height="2390"><figcaption>随便问，答案有出处</figcaption></figure></div></div></section>
+<section><h2><span>App 里的样子</span></h2>
+<div class="strip"><div class="shots" tabindex="0" role="group" aria-label="App 里的样子"><figure><img src="/assets/ios/hans/03-transcript.webp" width="780" height="1695" alt="在 iPhone 上转文字" loading="lazy"><figcaption>在 iPhone 上转文字</figcaption></figure><figure><img src="/assets/ios/hans/02-summary.webp" width="780" height="1695" alt="纪要和待办，自动写好" loading="lazy"><figcaption>纪要和待办，自动写好</figcaption></figure><figure><img src="/assets/ios/hans/04-wiki.webp" width="780" height="1695" alt="全都进你自己的 Wiki" loading="lazy"><figcaption>全都进你自己的 Wiki</figcaption></figure><figure><img src="/assets/ios/hans/09-graph.webp" width="780" height="1695" alt="人、项目、想法，连成一张图" loading="lazy"><figcaption>人、项目、想法，连成一张图</figcaption></figure><figure><img src="/assets/ios/hans/07-ask.webp" width="780" height="1695" alt="随便问，答案有出处" loading="lazy"><figcaption>随便问，答案有出处</figcaption></figure></div>
+<div class="turn"><button type="button" aria-label="上一张"><svg class="i" aria-hidden="true"><use href="#i-prev"/></svg></button><button type="button" aria-label="下一张"><svg class="i" aria-hidden="true"><use href="#i-next"/></svg></button></div></div>
+</section>
 
-<section><div class="wrap"><div class="cols">
-<div class="box"><h3>免费用起来，买一次</h3><ul><li>录音、转写、导入、导出：不限</li><li>AI 纪要：每月 20 场会议或资料免费</li><li>一次内购解锁后不限场数，不是订阅</li><li>用你自己的模型账号时，那一家可能按用量收费</li></ul></div>
-<div class="box"><h3>隐私</h3><ul><li>没有账号，会脉没有服务器</li><li>转文字、区分发言人在你的设备上做</li><li>录音和照片留在设备上，除非你同步到自己的 iCloud</li><li>你选的模型只拿到文字，拿不到录音、视频和照片</li><li>没有统计分析、没有广告、没有跟踪</li></ul></div>
+<section class="tint"><div class="wrap"><div class="cols">
+<div class="box deal"><img class="logo" src="/assets/site/logo.png" alt="" width="256" height="256"><h3>免费用起来，买一次</h3><ul><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>录音、转写、导入、导出：不限</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>AI 纪要：每月 20 场会议或资料免费</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>一次内购解锁后不限场数，不是订阅</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>用你自己的模型账号时，那一家可能按用量收费</li></ul><a class="get" href="https://apps.apple.com/app/id6845703931">在 App Store 下载</a></div>
+<div class="box"><span class="tile"><svg class="i" aria-hidden="true"><use href="#i-lock"/></svg></span><h3>隐私</h3><ul><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>没有账号，会脉没有服务器</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>转文字、区分发言人在你的设备上做</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>录音和照片留在设备上，除非你同步到自己的 iCloud</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>你选的模型只拿到文字，和导入网页里的图，拿不到录音、视频和照片</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>没有统计分析、没有广告、没有跟踪</li></ul></div>
 </div></div></section>
 </main>
 <footer><div class="wrap">
-<span>需要 iOS 26 或 iPadOS 26 或更高版本。</span>
-<a href="/zh-hans/">会脉 Mac 版</a><a href="/zh-hans/support/">技术支持</a><a href="/zh-hans/privacy/">隐私政策</a><a href="/zh-hans/terms/">服务条款</a>
+<span class="brand"><img src="/assets/site/logo.png" alt="" width="32" height="32">会脉</span><span class="req">需要 iOS 26 或 iPadOS 26 或更高版本。</span>
+<span class="links"><a href="/zh-hans/">会脉 Mac 版</a><a href="/zh-hans/support/">技术支持</a><a href="/zh-hans/privacy/">隐私政策</a><a href="/zh-hans/terms/">服务条款</a></span>
 </div></footer>
-<script src="/assets/ios/graph.js" defer></script>
+<script src="/assets/site/graph.js" defer></script>
+<script src="/assets/site/page.js" defer></script>
 </body>
 </html>

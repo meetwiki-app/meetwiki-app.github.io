@@ -2,70 +2,86 @@
 <html lang="zh-Hant">
 <head>
 <meta charset="utf-8">
+<script src="/assets/site/lang.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
-
 <title>會脈 iPhone 和 iPad 版</title>
 <meta name="description" content="開會、上課、看影片，在 iPhone 或 iPad 上錄下來、轉成文字，AI 只讀逐字稿、不讀錄音。整理成你自己的 Wiki，模型由你選，買一次。">
+<meta property="og:title" content="會脈 iPhone 和 iPad 版">
+<meta property="og:description" content="開會、上課、看影片，在 iPhone 或 iPad 上錄下來、轉成文字，AI 只讀逐字稿、不讀錄音。整理成你自己的 Wiki，模型由你選，買一次。">
+<link rel="canonical" href="https://meetwiki-app.github.io/zh-hant/ios/">
 <link rel="alternate" hreflang="en" href="https://meetwiki-app.github.io/ios/">
 <link rel="alternate" hreflang="zh-Hans" href="https://meetwiki-app.github.io/zh-hans/ios/">
 <link rel="alternate" hreflang="zh-Hant" href="https://meetwiki-app.github.io/zh-hant/ios/">
-<link rel="stylesheet" href="/assets/ios/ios.css">
+<link rel="alternate" hreflang="ja" href="https://meetwiki-app.github.io/ja/ios/">
+<link rel="alternate" hreflang="ko" href="https://meetwiki-app.github.io/ko/ios/">
+<link rel="alternate" hreflang="es" href="https://meetwiki-app.github.io/es/ios/">
+<link rel="alternate" hreflang="pt-BR" href="https://meetwiki-app.github.io/pt-br/ios/">
+<link rel="alternate" hreflang="fr" href="https://meetwiki-app.github.io/fr/ios/">
+<link rel="alternate" hreflang="x-default" href="https://meetwiki-app.github.io/ios/">
+<link rel="icon" type="image/png" href="/assets/site/icon.png">
+<link rel="stylesheet" href="/assets/site/site.css">
 </head>
-<body>
+<body class="ios">
+<svg class="sprite" aria-hidden="true"><symbol id="i-wave" viewBox="0 0 24 24"><path d="M3 10.5v3M7 7v10M11 3.5v17M15 8v8M19 5.5v13M22 11v2"/></symbol><symbol id="i-tune" viewBox="0 0 24 24"><path d="M3 8h9M18 8h3M3 16h3M12 16h9"/><circle cx="15" cy="8" r="2.8"/><circle cx="9" cy="16" r="2.8"/></symbol><symbol id="i-tag" viewBox="0 0 24 24"><path d="M12.6 3.5h6.4a1.5 1.5 0 0 1 1.5 1.5v6.4a2 2 0 0 1-.6 1.4l-7 7a2 2 0 0 1-2.8 0l-5.9-5.9a2 2 0 0 1 0-2.8l7-7a2 2 0 0 1 1.4-.6z"/><circle cx="16" cy="8" r="1.3"/></symbol><symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6.8c-2-1.6-4.9-2.3-8.5-2.3v13.2c3.6 0 6.5.6 8.5 2.2 2-1.6 4.9-2.2 8.5-2.2V4.5c-3.6 0-6.5.7-8.5 2.3zM12 6.8v13.1"/></symbol><symbol id="i-graph" viewBox="0 0 24 24"><path d="M7.2 15.6l3.6-7.4M13.7 7.9l3.4 6M8.4 17.3l7.7-.6"/><circle cx="6" cy="17.8" r="2.6"/><circle cx="12" cy="5.8" r="2.6"/><circle cx="18.4" cy="16.3" r="2.6"/></symbol><symbol id="i-layers" viewBox="0 0 24 24"><path d="M12 3.2l9 4.6-9 4.6-9-4.6zM3 12.3l9 4.6 9-4.6M3 16.7l9 4.6 9-4.6"/></symbol><symbol id="i-cloud" viewBox="0 0 24 24"><path d="M7 18.8h10.4a4.1 4.1 0 0 0 .7-8.1A6.2 6.2 0 0 0 6.3 9.9 4.5 4.5 0 0 0 7 18.8z"/></symbol><symbol id="i-nobot" viewBox="0 0 24 24"><rect x="5" y="8.5" width="14" height="10.5" rx="3"/><path d="M12 8.5V5M9.5 13.2v1M14.5 13.2v1M3.5 3.5l17 17"/></symbol><symbol id="i-screen" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12.5" rx="2.2"/><path d="M7 8.3h10M7 12h6M12 16.5v4M8.5 20.5h7"/></symbol><symbol id="i-doc" viewBox="0 0 24 24"><path d="M7 3.5h6.5l5 5v10.5a1.5 1.5 0 0 1-1.5 1.5H7A1.5 1.5 0 0 1 5.500 19V5A1.5 1.5 0 0 1 7 3.500zM13.5 3.500v5h5M9 13h6M9 16.500h4"/></symbol><symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.500 11.500a6.500 6.500 0 0 0 13 0M12 18v3"/></symbol><symbol id="i-film" viewBox="0 0 24 24"><rect x="3.500" y="5" width="17" height="14" rx="2.600"/><path d="M10.300 9.300v5.400l4.500-2.700z"/></symbol><symbol id="i-photo" viewBox="0 0 24 24"><rect x="3.500" y="4.500" width="17" height="15" rx="2.600"/><circle cx="9" cy="9.700" r="1.600"/><path d="M4 17.200l4.800-4.300 3.400 3 3.700-3.900 4.400 4.300"/></symbol><symbol id="i-pen" viewBox="0 0 24 24"><path d="M4 20l1-4.300L16.300 4.400a2.100 2.100 0 0 1 3 3L8 18.800zM14.300 6.400l3 3M13 20h7"/></symbol><symbol id="i-laptop" viewBox="0 0 24 24"><rect x="4.800" y="4.500" width="14.400" height="10.500" rx="2"/><path d="M2.500 18.800h19"/></symbol><symbol id="i-people" viewBox="0 0 24 24"><circle cx="9" cy="8.300" r="3.300"/><path d="M2.800 19.500c.4-3.600 2.800-5.600 6.200-5.600s5.800 2 6.200 5.600M15.600 5.300a3.300 3.300 0 0 1 0 6M17.600 14.300c2 .8 3.300 2.500 3.600 5.200"/></symbol><symbol id="i-days" viewBox="0 0 24 24"><rect x="3.500" y="5" width="17" height="15.500" rx="2.600"/><path d="M3.500 10h17M8 3v4M16 3v4M8 14h3M13 17h3"/></symbol><symbol id="i-chat" viewBox="0 0 24 24"><path d="M6.500 4.500h11a3 3 0 0 1 3 3v6a3 3 0 0 1-3 3H11l-4.500 4v-4a3 3 0 0 1-3-3v-6a3 3 0 0 1 3-3zM8 9h8M8 12.300h5"/></symbol><symbol id="i-cap" viewBox="0 0 24 24"><path d="M12 4.800l10 4.700-10 4.700L2 9.500zM6 11.800v4.700c3.500 2.500 8.500 2.500 12 0v-4.700"/></symbol><symbol id="i-lock" viewBox="0 0 24 24"><rect x="4.500" y="10.500" width="15" height="10" rx="2.600"/><path d="M8 10.500V7.500a4 4 0 0 1 8 0v3M12 14.500v2"/></symbol><symbol id="i-check" viewBox="0 0 24 24"><path d="M4.500 12.800l4.700 4.700L19.500 7"/></symbol><symbol id="i-prev" viewBox="0 0 24 24"><path d="M14.500 5.500L8 12l6.500 6.500"/></symbol><symbol id="i-next" viewBox="0 0 24 24"><path d="M9.500 5.500L16 12l-6.500 6.500"/></symbol></svg>
 <header class="top"><div class="wrap">
-<a class="brand" href="/zh-hant/ios/">會脈</a>
-<nav aria-label="Site"><a href="/zh-hant/">Mac</a><a href="/zh-hant/ios/" aria-current="page">iPhone 和 iPad</a><a href="/zh-hant/support/">技術支援</a><a href="/zh-hant/privacy/">隱私權政策</a></nav>
-<span class="langs"><a href="/ios/" hreflang="en">English</a> · <a href="/zh-hans/ios/" hreflang="zh-Hans">简体中文</a> · <a href="/zh-hant/ios/" hreflang="zh-Hant" aria-current=page>繁體中文</a></span>
+<a class="brand" href="/zh-hant/ios/"><img src="/assets/site/logo.png" alt="" width="32" height="32">會脈</a>
+<nav aria-label="會脈"><a href="/zh-hant/">Mac</a><a href="/zh-hant/ios/" aria-current="page">iPhone 和 iPad</a><a href="/zh-hant/support/">技術支援</a><a href="/zh-hant/privacy/">隱私權政策</a></nav>
+<details class="mw-langs"><summary aria-label="語言: 繁體中文"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.6"/><path d="M2.4 10h15.2M10 2.4c2.4 2.2 3.4 4.8 3.4 7.6s-1 5.4-3.4 7.6c-2.4-2.2-3.4-4.8-3.4-7.6s1-5.4 3.4-7.6z"/></svg><span>繁體中文</span><svg class="down" viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 3.2 5 6.8l3.5-3.6"/></svg></summary><div class="menu"><a href="/ios/" hreflang="en" lang="en" data-l="en">English</a><a href="/zh-hans/ios/" hreflang="zh-Hans" lang="zh-Hans" data-l="zh-hans">简体中文</a><a href="/zh-hant/ios/" hreflang="zh-Hant" lang="zh-Hant" data-l="zh-hant" aria-current=page>繁體中文</a><a href="/ja/ios/" hreflang="ja" lang="ja" data-l="ja">日本語</a><a href="/ko/ios/" hreflang="ko" lang="ko" data-l="ko">한국어</a><a href="/es/ios/" hreflang="es" lang="es" data-l="es">Español</a><a href="/pt-br/ios/" hreflang="pt-BR" lang="pt-BR" data-l="pt-br">Português (Brasil)</a><a href="/fr/ios/" hreflang="fr" lang="fr" data-l="fr">Français</a></div></details>
 </div></header>
-
 <main>
 <section class="hero"><div class="wrap">
+<img class="logo" src="/assets/site/logo.png" alt="" width="256" height="256">
 <p class="eyebrow">會脈 · iPhone 和 iPad</p>
-<h1>在這裡錄，在這裡轉文字，存進你自己的 Wiki。</h1>
-<p class="lead">聲音在 iPhone 或 iPad 上轉成文字，AI 只讀逐字稿、不讀錄音，所以用量低。</p><p class="lead">在支援的裝置上，點一下就能用 Apple Intelligence，不用自己設定；也能接你自己的模型。買一次，沒有訂閱。</p>
-<a class="soon" href="https://apps.apple.com/app/id6845703931">在 App Store 下載</a>
-<a class="alt" href="/zh-hant/">找 Mac 版？→</a>
-</div></section>
+<h1><span>在這裡錄，</span><span>在這裡轉文字，</span><span>存進你自己的 Wiki。</span></h1>
+<p class="lead"><span>聲音在 iPhone 或 iPad 上轉成文字，</span><span>AI 只讀逐字稿、不讀錄音，</span><span>所以用量低。</span></p><p class="lead"><span>在支援的裝置上，</span><span>點一下就能用 Apple Intelligence，</span><span>不用自己設定；</span><span>也能接你自己的模型。</span><span>買一次，</span><span>沒有訂閱。</span></p>
+<p class="acts"><a class="get" href="https://apps.apple.com/app/id6845703931">在 App Store 下載</a><a href="/zh-hant/">找 Mac 版？⁠→</a></p>
+</div>
+<div class="stage"><img class="line" src="/assets/site/line.svg" alt="" width="1240" height="330"><figure class="pad"><img src="/assets/ios/hant/pad-graph.webp" width="1500" height="1125" alt="人、專案、想法，連成一張圖"></figure><figure class="phone"><img src="/assets/ios/hant/03-transcript.webp" width="780" height="1695" alt="在 iPhone 上轉文字"></figure></div>
+</section>
 
-<section class="alt-bg"><div class="wrap">
-<h2>為什麼是會脈</h2><p class="sub">六件事，每一件都能在 App 裡自己看到。</p>
-<div class="points"><div class="point"><div class="n">01</div><h3>在手機上轉文字，AI 只讀逐字稿</h3><p>聲音在 iPhone 上轉成文字，AI 只讀逐字稿、不讀錄音，所以用量低；不按分鐘收費。</p></div><div class="point"><div class="n">02</div><h3>模型由你選</h3><p>在支援的裝置上，點一下就能用 Apple Intelligence，不用自己設定；也能連接你自己的 OpenRouter、OpenAI、Anthropic、Google Gemini、Amazon Bedrock 帳號。隨時能換。</p></div><div class="point"><div class="n">03</div><h3>買一次，沒有訂閱</h3><p>錄音、轉寫、匯入、匯出都免費；AI 會議紀錄每月 20 場會議或資料免費，買一次就不限。</p></div><div class="point"><div class="n">04</div><h3>什麼都整理進你的 Wiki</h3><p>會議、網課、文件、錄音、影片、照片，自動寫好摘要、加上標籤，能問，答案有出處。</p></div><div class="point"><div class="n">05</div><h3>知識圖譜</h3><p>會脈從會議和資料裡找出人、專案、概念，把它們連成一張圖。</p></div><div class="point"><div class="n">06</div><h3>用你自己的 iCloud</h3><p>iPhone 和 iPad 用你自己的 iCloud 同步會議和 Wiki；預設只傳文字，錄音、影片、照片要自己打開。</p></div></div>
+<section class="tint"><div class="wrap">
+<h2><span>為什麼是會脈</span></h2><p class="sub"><span>六件事，</span><span>每一件都能在 App 裡自己看到。</span></p>
+<div class="points"><div class="point p0"><span class="tile"><svg class="i" aria-hidden="true"><use href="#i-wave"/></svg></span><h3><span>在手機上轉文字，</span><span>AI 只讀逐字稿</span></h3><p>聲音在 iPhone 上轉成文字，AI 只讀逐字稿、不讀錄音，所以用量低；不按分鐘收費。</p><div class="shot"><img src="/assets/site/ios-p0-hant.webp" width="1320" height="640" alt="" loading="lazy"></div></div><div class="point p1"><span class="tile"><svg class="i" aria-hidden="true"><use href="#i-tune"/></svg></span><h3><span>模型由你選</span></h3><p>在支援的裝置上，點一下就能用 Apple Intelligence，不用自己設定；也能連接你自己的 OpenRouter、OpenAI、Anthropic、Google Gemini、Amazon Bedrock 帳號。隨時能換。</p></div><div class="point p2"><span class="tile"><svg class="i" aria-hidden="true"><use href="#i-tag"/></svg></span><h3><span>買一次，</span><span>沒有訂閱</span></h3><p>錄音、轉寫、匯入、匯出都免費；AI 會議紀錄每月 20 場會議或資料免費，買一次就不限。</p></div><div class="point p3"><span class="tile"><svg class="i" aria-hidden="true"><use href="#i-book"/></svg></span><h3><span>什麼都整理進你的 Wiki</span></h3><p>會議、網課、文件、錄音、影片、照片，自動寫好摘要、加上標籤，能問，答案有出處。</p><div class="shot"><img src="/assets/site/ios-p3-hant.webp" width="1320" height="640" alt="" loading="lazy"></div></div><div class="point p4"><span class="tile"><svg class="i" aria-hidden="true"><use href="#i-graph"/></svg></span><h3><span>知識圖譜</span></h3><p>會脈從會議和資料裡找出人、專案、概念，把它們連成一張圖。這一項要接 Apple Intelligence 以外的模型。</p></div><div class="point p5"><span class="tile"><svg class="i" aria-hidden="true"><use href="#i-cloud"/></svg></span><h3><span>用你自己的 iCloud</span></h3><p>iPhone 和 iPad 用你自己的 iCloud 同步會議和 Wiki；預設只傳文字，錄音、影片、照片要自己打開。</p></div></div>
 </div></section>
 
 <section><div class="wrap">
-<h2>為什麼只讀逐字稿，用量低</h2><p class="sub">會脈先在你的裝置上把聲音變成文字，AI 只讀這份文字。</p>
-<div class="tokens"><div class="tk"><b>1 小時</b><span>會議，在 iPhone 上錄</span></div><span class="arrow" aria-hidden="true">→</span><div class="tk"><b>約 7,200–9,000 個英文詞</b><span>在裝置上轉成文字</span></div><span class="arrow" aria-hidden="true">→</span><div class="tk on"><b>約 1 萬–1.2 萬 token</b><span>AI 要讀的量</span></div></div>
+<h2><span>為什麼只讀逐字稿，</span><span>用量低</span></h2><p class="sub"><span>會脈先在你的裝置上把聲音變成文字，</span><span>AI 只讀這份文字。</span></p>
+<div class="tokens"><div class="tk"><svg viewBox="0 0 150 56" aria-hidden="true"><rect x="4" y="15.2" width="4" height="25.7" rx="2" fill="currentColor"/><rect x="12" y="7.6" width="4" height="40.8" rx="2" fill="currentColor"/><rect x="20" y="7.7" width="4" height="40.7" rx="2" fill="currentColor"/><rect x="28" y="16.3" width="4" height="23.4" rx="2" fill="currentColor"/><rect x="36" y="20.5" width="4" height="15.0" rx="2" fill="currentColor"/><rect x="44" y="18.3" width="4" height="19.4" rx="2" fill="currentColor"/><rect x="52" y="10.2" width="4" height="35.6" rx="2" fill="currentColor"/><rect x="60" y="3.9" width="4" height="48.2" rx="2" fill="currentColor"/><rect x="68" y="8.0" width="4" height="40.0" rx="2" fill="currentColor"/><rect x="76" y="21.2" width="4" height="13.5" rx="2" fill="currentColor"/><rect x="84" y="15.7" width="4" height="24.7" rx="2" fill="currentColor"/><rect x="92" y="7.9" width="4" height="40.2" rx="2" fill="currentColor"/><rect x="100" y="5.7" width="4" height="44.6" rx="2" fill="currentColor"/><rect x="108" y="9.1" width="4" height="37.8" rx="2" fill="currentColor"/><rect x="116" y="18.7" width="4" height="18.6" rx="2" fill="currentColor"/><rect x="124" y="17.1" width="4" height="21.9" rx="2" fill="currentColor"/><rect x="132" y="12.3" width="4" height="31.4" rx="2" fill="currentColor"/><rect x="140" y="11.0" width="4" height="34.0" rx="2" fill="currentColor"/></svg><b><span>1 小時</span></b><span>會議，在 iPhone 上錄</span></div><div class="tk"><svg viewBox="0 0 150 56" aria-hidden="true"><rect x="25" y="4" width="100" height="6" rx="3" fill="currentColor" fill-opacity="1"/><rect x="25" y="17" width="86" height="6" rx="3" fill="currentColor" fill-opacity="0.75"/><rect x="25" y="30" width="96" height="6" rx="3" fill="currentColor" fill-opacity="0.55"/><rect x="25" y="43" width="52" height="6" rx="3" fill="currentColor" fill-opacity="0.35"/></svg><b><span>約 7,200–9,000 個英文詞</span></b><span>在裝置上轉成文字</span></div><div class="tk"><svg viewBox="0 0 150 56" aria-hidden="true"><rect x="48" y="8" width="9" height="9" rx="3" fill="currentColor" fill-opacity="1"/><rect x="63" y="8" width="9" height="9" rx="3" fill="currentColor" fill-opacity="1"/><rect x="78" y="8" width="9" height="9" rx="3" fill="currentColor" fill-opacity="1"/><rect x="93" y="8" width="9" height="9" rx="3" fill="currentColor" fill-opacity="1"/><rect x="48" y="23" width="9" height="9" rx="3" fill="currentColor" fill-opacity="1"/><rect x="63" y="23" width="9" height="9" rx="3" fill="currentColor" fill-opacity="1"/><rect x="78" y="23" width="9" height="9" rx="3" fill="currentColor" fill-opacity="1"/><rect x="93" y="23" width="9" height="9" rx="3" fill="currentColor" fill-opacity="1"/><rect x="48" y="38" width="9" height="9" rx="3" fill="currentColor" fill-opacity="1"/><rect x="63" y="38" width="9" height="9" rx="3" fill="currentColor" fill-opacity="0.3"/><rect x="78" y="38" width="9" height="9" rx="3" fill="currentColor" fill-opacity="0.3"/><rect x="93" y="38" width="9" height="9" rx="3" fill="currentColor" fill-opacity="0.3"/></svg><b><span>約 1 萬–1.2 萬 token</span></b><span>AI 要讀的量</span></div></div>
 <p class="fine">這是英文的大約數。對話一般每分鐘 120–150 個詞（<a href="https://virtualspeech.com/blog/average-speaking-rate-words-per-minute">VirtualSpeech，引美國國家嗓音與言語中心</a>），100 個 token 約等於 75 個英文詞（<a href="https://help.openai.com/en/articles/4936856-what-are-tokens-and-how-to-count-them">OpenAI</a>）。真實數字會隨語言、說話人和模型變；中文的換算和英文不一樣。投影上辨識的字和寫出的會議紀錄會再多一點。</p>
 </div></section>
 
-<section class="alt-bg"><div class="wrap">
-<h2>看它們怎麼連起來</h2><p class="sub">下面是一張能點的範例圖，資料是編的。點一個圓點，或點左邊的來源，看會脈從裡面找出了什麼。</p>
+<section class="tint"><div class="wrap">
+<h2><span>看它們怎麼連起來</span></h2><p class="sub"><span>下面是一張能點的範例圖，</span><span>資料是編的。</span><span>點一個圓點，</span><span>或點一個來源，</span><span>看會脈從裡面找出了什麼。</span></p>
 <div id="mw-graph" class="graph-demo" data-lang="hant"><noscript>圖譜演示要打開 JavaScript。</noscript></div>
 <p class="graph-note">在 App 裡：Wiki › 圖譜。圓點是條目：從你的會議和資料裡找出的人物、組織、專案、產品、概念。點一個，相連的亮起來；打開條目，就看到它出自哪幾場會、哪幾份資料。</p>
 </div></section>
 
 <section><div class="wrap">
-<h2>你手邊的東西，也整理進來</h2><p class="sub">在 Wiki 點「+」。辨識文字和轉文字在裝置上做；摘要用你選的模型。</p>
-<div class="rows"><div class="row"><div class="ic" aria-hidden="true">📄</div><div><h3>文件和網頁</h3><p>PDF、Word、Excel、PowerPoint 和網頁連結：讀出文字，寫好摘要、加上標籤，放進 Wiki。</p></div></div><div class="row"><div class="ic" aria-hidden="true">🎙</div><div><h3>錄音</h3><p>轉成文字，分清楚誰在說話。</p></div></div><div class="row"><div class="ic" aria-hidden="true">🎬</div><div><h3>影片</h3><p>聲音轉文字；畫面每 30 秒取一張，沒變的跳過，辨識上面的字；再寫摘要、加標籤。</p></div></div><div class="row"><div class="ic" aria-hidden="true">🖼</div><div><h3>照片</h3><p>在裝置上辨識文字、自動加標籤。</p></div></div></div>
+<h2><span>你手邊的東西，</span><span>也整理進來</span></h2><p class="sub"><span>在 Wiki 點「+」。</span><span>辨識文字和轉文字在裝置上做；</span><span>摘要用你選的模型。</span></p>
+<div class="rows n4"><div class="row"><span class="tile"><svg class="i" aria-hidden="true"><use href="#i-doc"/></svg></span><div><h3>文件和網頁</h3><p>PDF、Word、Excel、PowerPoint 和網頁連結：讀出文字，寫好摘要、加上標籤，放進 Wiki。</p></div></div><div class="row"><span class="tile"><svg class="i" aria-hidden="true"><use href="#i-mic"/></svg></span><div><h3>錄音</h3><p>轉成文字，分清楚誰在說話。</p></div></div><div class="row"><span class="tile"><svg class="i" aria-hidden="true"><use href="#i-film"/></svg></span><div><h3>影片</h3><p>聲音轉文字；畫面每 30 秒取一張，沒變的跳過，辨識上面的字；再寫摘要、加標籤。</p></div></div><div class="row"><span class="tile"><svg class="i" aria-hidden="true"><use href="#i-photo"/></svg></span><div><h3>照片</h3><p>在裝置上辨識文字、自動加標籤。</p></div></div></div>
 </div></section>
 
-<section class="alt-bg"><div class="wrap">
-<h2>想錄的都能錄</h2>
-<div class="rows"><div class="row"><div class="ic" aria-hidden="true">👥</div><div><h3>現場會議</h3><p>把 iPhone 或 iPad 放在桌上，點「錄音」。打開相機，白板或投影一變就留一張。</p></div></div><div class="row"><div class="ic" aria-hidden="true">▶️</div><div><h3>影片與網課</h3><p>錄下裝置上播放的影片和網課，每 30 秒一張截圖。通話和視訊會議 App 通話時的聲音錄不到，只有畫面。</p></div></div><div class="row"><div class="ic" aria-hidden="true">💬</div><div><h3>隨便問，答案有出處</h3><p>「我們答應了這個客戶哪些事？」每個回答都列出出處，點開就到那一秒、那一頁。</p></div></div></div>
+<section class="tint"><div class="wrap">
+<h2><span>想錄的都能錄</span></h2>
+<div class="rows n3"><div class="row"><span class="tile"><svg class="i" aria-hidden="true"><use href="#i-people"/></svg></span><div><h3>現場會議</h3><p>把 iPhone 或 iPad 放在桌上，點「錄音」。打開相機，白板或投影一變就留一張。</p></div></div><div class="row"><span class="tile"><svg class="i" aria-hidden="true"><use href="#i-film"/></svg></span><div><h3>影片與網課</h3><p>錄下裝置上播放的影片和網課，每 30 秒一張截圖。通話和視訊會議 App 通話時的聲音錄不到，只有畫面。</p></div></div><div class="row"><span class="tile"><svg class="i" aria-hidden="true"><use href="#i-chat"/></svg></span><div><h3>隨便問，答案有出處</h3><p>「我們答應了這個客戶哪些事？」每個回答都列出出處，點開就到那一秒、那一頁。</p></div></div></div>
 </div></section>
 
-<section><div class="wrap"><h2>App 裡的樣子</h2><div class="shots"><figure><img src="/assets/ios/shots/03-transcript-zh-hant.jpg" alt="在 iPhone 上轉文字" loading="lazy" width="1100" height="2390"><figcaption>在 iPhone 上轉文字</figcaption></figure><figure><img src="/assets/ios/shots/02-summary-zh-hant.jpg" alt="會議紀錄和待辦，自動寫好" loading="lazy" width="1100" height="2390"><figcaption>會議紀錄和待辦，自動寫好</figcaption></figure><figure><img src="/assets/ios/shots/04-wiki-zh-hant.jpg" alt="全都進你自己的 Wiki" loading="lazy" width="1100" height="2390"><figcaption>全都進你自己的 Wiki</figcaption></figure><figure><img src="/assets/ios/shots/09-graph-zh-hant.jpg" alt="人、專案、想法，連成一張圖" loading="lazy" width="1100" height="2390"><figcaption>人、專案、想法，連成一張圖</figcaption></figure><figure><img src="/assets/ios/shots/07-ask-zh-hant.jpg" alt="隨便問，答案有出處" loading="lazy" width="1100" height="2390"><figcaption>隨便問，答案有出處</figcaption></figure></div></div></section>
+<section><h2><span>App 裡的樣子</span></h2>
+<div class="strip"><div class="shots" tabindex="0" role="group" aria-label="App 裡的樣子"><figure><img src="/assets/ios/hant/03-transcript.webp" width="780" height="1695" alt="在 iPhone 上轉文字" loading="lazy"><figcaption>在 iPhone 上轉文字</figcaption></figure><figure><img src="/assets/ios/hant/02-summary.webp" width="780" height="1695" alt="會議紀錄和待辦，自動寫好" loading="lazy"><figcaption>會議紀錄和待辦，自動寫好</figcaption></figure><figure><img src="/assets/ios/hant/04-wiki.webp" width="780" height="1695" alt="全都進你自己的 Wiki" loading="lazy"><figcaption>全都進你自己的 Wiki</figcaption></figure><figure><img src="/assets/ios/hant/09-graph.webp" width="780" height="1695" alt="人、專案、想法，連成一張圖" loading="lazy"><figcaption>人、專案、想法，連成一張圖</figcaption></figure><figure><img src="/assets/ios/hant/07-ask.webp" width="780" height="1695" alt="隨便問，答案有出處" loading="lazy"><figcaption>隨便問，答案有出處</figcaption></figure></div>
+<div class="turn"><button type="button" aria-label="上一張"><svg class="i" aria-hidden="true"><use href="#i-prev"/></svg></button><button type="button" aria-label="下一張"><svg class="i" aria-hidden="true"><use href="#i-next"/></svg></button></div></div>
+</section>
 
-<section><div class="wrap"><div class="cols">
-<div class="box"><h3>免費用起來，買一次</h3><ul><li>錄音、轉寫、匯入、匯出：不限</li><li>AI 會議紀錄：每月 20 場會議或資料免費</li><li>一次 App 內購買解鎖後不限場數，不是訂閱</li><li>用你自己的模型帳號時，那一家可能按用量收費</li></ul></div>
-<div class="box"><h3>隱私</h3><ul><li>沒有帳號，會脈沒有伺服器</li><li>轉文字、區分發言人在你的裝置上做</li><li>錄音和照片留在裝置上，除非你同步到自己的 iCloud</li><li>你選的模型只拿到文字，拿不到錄音、影片和照片</li><li>沒有統計分析、沒有廣告、沒有追蹤</li></ul></div>
+<section class="tint"><div class="wrap"><div class="cols">
+<div class="box deal"><img class="logo" src="/assets/site/logo.png" alt="" width="256" height="256"><h3>免費用起來，買一次</h3><ul><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>錄音、轉寫、匯入、匯出：不限</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>AI 會議紀錄：每月 20 場會議或資料免費</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>一次 App 內購買解鎖後不限場數，不是訂閱</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>用你自己的模型帳號時，那一家可能按用量收費</li></ul><a class="get" href="https://apps.apple.com/app/id6845703931">在 App Store 下載</a></div>
+<div class="box"><span class="tile"><svg class="i" aria-hidden="true"><use href="#i-lock"/></svg></span><h3>隱私</h3><ul><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>沒有帳號，會脈沒有伺服器</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>轉文字、區分發言人在你的裝置上做</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>錄音和照片留在裝置上，除非你同步到自己的 iCloud</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>你選的模型只拿到文字，和匯入網頁裡的圖，拿不到錄音、影片和照片</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>沒有統計分析、沒有廣告、沒有追蹤</li></ul></div>
 </div></div></section>
 </main>
 <footer><div class="wrap">
-<span>需要 iOS 26 或 iPadOS 26 或更新版本。</span>
-<a href="/zh-hant/">會脈 Mac 版</a><a href="/zh-hant/support/">技術支援</a><a href="/zh-hant/privacy/">隱私權政策</a><a href="/zh-hant/terms/">服務條款</a>
+<span class="brand"><img src="/assets/site/logo.png" alt="" width="32" height="32">會脈</span><span class="req">需要 iOS 26 或 iPadOS 26 或更新版本。</span>
+<span class="links"><a href="/zh-hant/">會脈 Mac 版</a><a href="/zh-hant/support/">技術支援</a><a href="/zh-hant/privacy/">隱私權政策</a><a href="/zh-hant/terms/">服務條款</a></span>
 </div></footer>
-<script src="/assets/ios/graph.js" defer></script>
+<script src="/assets/site/graph.js" defer></script>
+<script src="/assets/site/page.js" defer></script>
 </body>
 </html>
