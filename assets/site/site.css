@@ -86,6 +86,15 @@ h2 { font-size: clamp(28px, 4vw, 44px); line-height: 1.18; letter-spacing: -.022
 h2 + .rows, h2 + .shots { margin-top: 36px; }
 .tile { display: grid; place-items: center; width: 46px; height: 46px; border-radius: 14px; background: var(--accent-soft); color: var(--accent); flex: none; }
 
+/* 介绍视频 */
+section.film { padding-top: 0; } .film .sub { margin-bottom: 30px; }
+.player { position: relative; max-width: 1000px; margin: 0 auto; border-radius: 24px; overflow: hidden; isolation: isolate; }   /* 不加阴影：Safari 在阴影末端会留一条淡线 */
+.player video { display: block; width: 100%; height: auto; object-fit: cover; } .player.tall { border-radius: 38px; }   /* 竖屏的在截图条里，和截图一样宽 */
+.player button { display: none; position: absolute; inset: 0; width: 100%; padding: 0; border: 0; background: none; cursor: pointer; place-items: center; border-radius: inherit; }
+.js .player:not(.on) button { display: grid; }
+.player svg { width: 92px; height: 92px; padding: 25px; border-radius: 50%; background: #0a7a70; fill: #fff; box-shadow: 0 0 0 6px rgba(255,255,255,.34), 0 14px 34px rgba(0,14,13,.42); transition: transform .15s; }
+.player.tall svg { width: 72px; height: 72px; padding: 19px; } .player button:hover svg { transform: scale(1.06); } .player button:focus-visible { outline-offset: -6px; outline-color: #fff; }
+
 /* 亮点 */
 .points { display: grid; gap: 18px; }
 .point { display: flex; flex-direction: column; background: var(--card); border: 1px solid var(--line); border-radius: 24px; padding: 26px; box-shadow: var(--shadow); overflow: hidden; min-width: 0; }
@@ -204,7 +213,7 @@ footer .req { flex: 1 1 260px; }
   .hero .logo { width: 84px; height: 84px; }
   .stage { margin: 36px 14px 0; border-radius: 26px; } .mac .stage { aspect-ratio: 1 / .92; }
   .stage .w1 { left: 5%; top: 19%; width: 104%; } .stage .w2 { right: 5%; top: 47%; width: 96%; }
-  .mac .shots img, .stage .win img { border-radius: 7px; }
+  .mac .shots img, .stage .win img { border-radius: 7px; } .player:not(.tall) { border-radius: 14px; } .player svg { width: 64px; height: 64px; padding: 17px; }
   .ios .stage { aspect-ratio: 1 / .98; } .stage .phone { left: 6%; top: 18%; width: 46%; padding: 1.4%; } .stage .pad { right: auto; left: 30%; top: 33%; width: 118%; padding: 2%; }
   .point { padding: 22px; } .point .shot { margin: 20px -22px -22px 0; }
   .row { padding: 20px; gap: 15px; } .box { padding: 26px; } .shots { gap: 16px; padding-left: 20px; padding-right: 20px; scroll-padding-left: 20px; }
