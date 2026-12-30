@@ -3,7 +3,7 @@
    特意要看英文的链接加 ?lang=en，不跳。 */
 (function () {
   "use strict";
-  var KEY = "mw-lang", ALL = ["en", "zh-hans", "zh-hant", "ja", "ko", "es", "pt-br", "fr"];
+  var KEY = "mw-lang", ALL = ["en", "zh-hans", "zh-hant", "ja", "ko", "es", "pt-br", "fr", "de", "it"];
   function saved() { try { var v = localStorage.getItem(KEY); return ALL.indexOf(v) >= 0 ? v : null; } catch (e) { return null; } }
   function save(v) { try { localStorage.setItem(KEY, v); } catch (e) {} }
   function system() {

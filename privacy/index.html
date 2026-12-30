@@ -18,6 +18,8 @@
 <link rel="alternate" hreflang="es" href="https://meetwiki-app.github.io/es/privacy/">
 <link rel="alternate" hreflang="pt-BR" href="https://meetwiki-app.github.io/pt-br/privacy/">
 <link rel="alternate" hreflang="fr" href="https://meetwiki-app.github.io/fr/privacy/">
+<link rel="alternate" hreflang="de" href="https://meetwiki-app.github.io/de/privacy/">
+<link rel="alternate" hreflang="it" href="https://meetwiki-app.github.io/it/privacy/">
 <link rel="alternate" hreflang="x-default" href="https://meetwiki-app.github.io/privacy/">
 <link rel="icon" type="image/png" href="/assets/site/icon.png">
 <link rel="stylesheet" href="/assets/site/site.css">
@@ -27,11 +29,11 @@
 <header class="top"><div class="wrap">
 <a class="brand" href="/"><img src="/assets/site/logo.png" alt="" width="32" height="32">MeetWiki</a>
 <nav aria-label="MeetWiki"><a href="/">Mac</a><a href="/ios/">iPhone &amp; iPad</a><a href="/support/">Support</a><a href="/privacy/" aria-current="page">Privacy</a></nav>
-<details class="mw-langs"><summary aria-label="Language: English"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.6"/><path d="M2.4 10h15.2M10 2.4c2.4 2.2 3.4 4.8 3.4 7.6s-1 5.4-3.4 7.6c-2.4-2.2-3.4-4.8-3.4-7.6s1-5.4 3.4-7.6z"/></svg><span>English</span><svg class="down" viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 3.2 5 6.8l3.5-3.6"/></svg></summary><div class="menu"><a href="/privacy/" hreflang="en" lang="en" data-l="en" aria-current=page>English</a><a href="/zh-hans/privacy/" hreflang="zh-Hans" lang="zh-Hans" data-l="zh-hans">简体中文</a><a href="/zh-hant/privacy/" hreflang="zh-Hant" lang="zh-Hant" data-l="zh-hant">繁體中文</a><a href="/ja/privacy/" hreflang="ja" lang="ja" data-l="ja">日本語</a><a href="/ko/privacy/" hreflang="ko" lang="ko" data-l="ko">한국어</a><a href="/es/privacy/" hreflang="es" lang="es" data-l="es">Español</a><a href="/pt-br/privacy/" hreflang="pt-BR" lang="pt-BR" data-l="pt-br">Português (Brasil)</a><a href="/fr/privacy/" hreflang="fr" lang="fr" data-l="fr">Français</a></div></details>
+<details class="mw-langs"><summary aria-label="Language: English"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.6"/><path d="M2.4 10h15.2M10 2.4c2.4 2.2 3.4 4.8 3.4 7.6s-1 5.4-3.4 7.6c-2.4-2.2-3.4-4.8-3.4-7.6s1-5.4 3.4-7.6z"/></svg><span>English</span><svg class="down" viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 3.2 5 6.8l3.5-3.6"/></svg></summary><div class="menu"><a href="/privacy/" hreflang="en" lang="en" data-l="en" aria-current=page>English</a><a href="/zh-hans/privacy/" hreflang="zh-Hans" lang="zh-Hans" data-l="zh-hans">简体中文</a><a href="/zh-hant/privacy/" hreflang="zh-Hant" lang="zh-Hant" data-l="zh-hant">繁體中文</a><a href="/ja/privacy/" hreflang="ja" lang="ja" data-l="ja">日本語</a><a href="/ko/privacy/" hreflang="ko" lang="ko" data-l="ko">한국어</a><a href="/es/privacy/" hreflang="es" lang="es" data-l="es">Español</a><a href="/pt-br/privacy/" hreflang="pt-BR" lang="pt-BR" data-l="pt-br">Português (Brasil)</a><a href="/fr/privacy/" hreflang="fr" lang="fr" data-l="fr">Français</a><a href="/de/privacy/" hreflang="de" lang="de" data-l="de">Deutsch</a><a href="/it/privacy/" hreflang="it" lang="it" data-l="it">Italiano</a></div></details>
 </div></header>
 <main><article class="wrap doc">
 <h1>MeetWiki Privacy Policy</h1>
-<p>Effective date: December 19, 2026<br />
+<p>Effective date: December 30, 2026<br />
 Developer: Leon Liu<br />
 Contact: meetwiki.app@outlook.com</p>
 <p>MeetWiki is an app that records meetings on your Mac, transcribes them and turns them into notes. This policy explains what content MeetWiki handles and where it goes.</p>
@@ -120,7 +122,8 @@ Content">API keys for AI model services</td>
 </tr>
 </tbody>
 </table>
-<p>Speech-to-text uses the speech recognition built into macOS. Speaker identification uses models installed with the app or downloaded to your Mac. Both run on-device; recordings are never uploaded.</p>
+<p>Speech-to-text uses the speech recognition built into macOS. Speaker identification uses models installed with the app or downloaded to your Mac. Both run on-device; recordings are never sent to a speech service.</p>
+<p><strong>Line-by-line translation of transcripts</strong> uses the translation built into Apple's system and runs on your device. The text is not sent to us or to the AI service you connect. The first time you use a language, the system asks before downloading a language pack from Apple. Translations are stored on that device only and do not sync. The AI translation in notes is different: it sends the selected text, or the whole note if nothing is selected, to the AI you choose.</p>
 <p>By default the data folder is inside the app's own container; you can move it to another folder in Settings. The content is gone once you delete the data folder or uninstall the app.</p>
 <h2>Content that leaves your Mac</h2>
 <p><strong>Sent to the AI model service you set up.</strong> When you generate notes, mind maps, to-dos or knowledge base entries, or use Q&amp;A, MeetWiki sends the text of the meeting to the model service you configured in Settings. This includes:
@@ -142,8 +145,10 @@ To check whether a model supports images, MeetWiki sends one small built-in test
 <li>The content is handled by the provider you chose under its own privacy policy and terms. The developer of MeetWiki does not receive or see it, and does not store your API key.</li>
 <li>If you use a model that runs on your Mac (for example Ollama), the text does not leave your Mac either.</li>
 </ul>
-<p><strong>Downloading model files.</strong> The live speaker identification model is downloaded from a model hosting site the first time you use it. This only downloads files and uploads none of your content; like any website, the host sees your network address.</p>
+<p><strong>Downloading model files.</strong> The speaker identification models are installed with the app. Only if a model file is missing or damaged does the app download it again from a model hosting site. This only downloads files and uploads none of your content; like any website, the host sees your network address.</p>
 <p><strong>Opening imported web pages.</strong> When you import a web page file, MeetWiki displays it in the background to read its content, just as a browser would, and the page may load images and scripts it references from the internet. No sign-in information is used and no browsing data is kept.</p>
+<p><strong>iCloud Sync (optional, off by default).</strong> When you turn on Settings &gt; iCloud Sync, MeetWiki syncs between your own Mac, iPhone and iPad through your private iCloud database. Meetings, transcripts, notes, to-dos, knowledge base, your own notes, custom vocabulary and the original files of imported documents are synced. Recordings, videos, screenshots and photos, and voiceprints each have their own switch, all off by default; you can also upload one meeting's media on its own. The data is stored in your own iCloud account and uses your iCloud storage. The developer cannot access it. Turning sync off keeps everything on this Mac, and Settings &gt; iCloud Sync can delete all MeetWiki data from your iCloud.</p>
+<p><strong>Reminders.</strong> Only when you click “Send to Reminders”: with your permission, MeetWiki adds those to-dos to the system Reminders app and keeps their completed state in step. It does not read or change your other reminders.</p>
 <p><strong>Calendar and location.</strong> With your permission, MeetWiki reads upcoming events from the system calendar to list your meetings and fill in the title and participants (read-only). Location is used only to label in-person meetings with a place name; only the place name is saved. Both are optional and neither is sent to the developer. The place name and participants are part of the meeting information and are sent along with the meeting text to the model service you configured when you generate notes.</p>
 <h2>On iPhone and iPad</h2>
 <p>This policy also covers MeetWiki for iPhone and iPad. Where it says “your Mac”, read “your iPhone or iPad”. The rules are the same as on the Mac: no MeetWiki account, no MeetWiki server, and no analytics, ads or tracking. The developer collects none of your content and cannot see it. The differences are below.</p>
@@ -175,7 +180,7 @@ Feature">Videos &amp; Classes</td>
 <td data-h="
 
 Feature">Camera</td>
-<td data-h="What MeetWiki does">Takes photos of a whiteboard, slides or paper. During a recording it can take one at intervals and keeps it only when the picture changes. Text is recognized on the device</td>
+<td data-h="What MeetWiki does">Takes photos of a whiteboard, slides or paper. During a recording it can take one at intervals and keeps it only when the picture changes; it records video as well only if you turn that on. Text is recognized on the device</td>
 <td data-h="Where the content goes">Stays on the device</td>
 </tr>
 <tr>
@@ -189,14 +194,14 @@ Feature">Photos</td>
 <td data-h="
 
 Feature">Calendar</td>
-<td data-h="What MeetWiki does">Read only: lists upcoming meetings with their title and attendees</td>
+<td data-h="What MeetWiki does">Read only: lists upcoming meetings with their title and attendees. To add a date agreed in a meeting, MeetWiki opens the system's new event screen, and nothing is added until you confirm there</td>
 <td data-h="Where the content goes">Stays on the device</td>
 </tr>
 <tr>
 <td data-h="
 
 Feature">Reminders</td>
-<td data-h="What MeetWiki does">Only when you tap “Send to Reminders”: adds those to-dos. MeetWiki does not read or change your other reminders</td>
+<td data-h="What MeetWiki does">Only when you tap “Send to Reminders”: adds those to-dos and keeps their completed state in step. MeetWiki does not read or change your other reminders</td>
 <td data-h="Where the content goes">Reminders on your device (and your own iCloud, if you sync Reminders)</td>
 </tr>
 <tr>
@@ -229,21 +234,21 @@ Feature">Keys for AI services</td>
 <td data-h="
 
 Feature">AI service</td>
-<td data-h="What MeetWiki does">When you generate notes, organize a document or ask a question, the text listed above under “Content that leaves your Mac” is sent to the service you chose: transcripts, text read from screenshots and photos, and document text. The recordings, videos and photos themselves are not sent. With Apple Intelligence (On-Device), it is processed on the device. With Apple Intelligence (Cloud), offered on systems that support it, it is processed by Apple's Private Cloud Compute under Apple's privacy terms. With your own provider account (for example OpenRouter), you first agree on a screen that names the provider; the text then goes straight to that provider with your key, under its terms, and never through the developer. One exception: when you import a web page and your model can read images, the pictures in that page (up to 8) are sent to it so it can describe diagrams; a small built-in test image is sent once to check whether the model can read images. There is no switch for this on iPhone and iPad. Apple Intelligence does not read images</td>
+<td data-h="What MeetWiki does">When you generate notes, organize a document or ask a question, the text listed above under “Content that leaves your Mac” is sent to the service you chose: transcripts, text read from screenshots and photos, and document text. The recordings, videos and photos themselves are not sent. With Apple Intelligence (On-Device), it is processed on the device. With Apple Intelligence (Cloud), offered on systems that support it, it is processed by Apple's Private Cloud Compute under Apple's privacy terms. With your own provider account (for example OpenRouter), you first agree on a screen that names the provider; the text then goes straight to that provider with your key, under its terms, and never through the developer. One exception: when you import a web page and your model can read images, the pictures in that page (up to 8) are sent to it so it can describe diagrams; a small built-in test image is sent once to check whether the model can read images. You can turn this off in Settings, under Generation. Apple Intelligence does not read images</td>
 <td data-h="Where the content goes">The service you chose</td>
 </tr>
 <tr>
 <td data-h="
 
 Feature">iCloud Sync</td>
-<td data-h="What MeetWiki does">Off until you turn it on. Syncs between your devices through your own private iCloud database. By default only text syncs (meetings, transcripts, notes, to-dos, wiki, tags and knowledge base) plus the original files of imported documents and their text. Recordings, videos, and screenshots and photos each have their own switch, all off by default; you can also upload one meeting's media on its own. Turning a switch off keeps files already in iCloud unless you choose to delete them. Settings &gt; iCloud Sync can delete all MeetWiki data from your iCloud</td>
+<td data-h="What MeetWiki does">Off until you turn it on. Syncs between your iPhone, iPad and Mac (MeetWiki 2.0 or later) through your own private iCloud database. By default only text syncs (meetings, transcripts, notes, to-dos, wiki, tags and knowledge base) plus the original files of imported documents and their text. Recordings, videos, screenshots and photos, and voice features (used by “Remember Voices”) each have their own switch, all off by default; you can also upload one meeting's media on its own. Turning a switch off keeps files already in iCloud unless you choose to delete them. Settings &gt; iCloud Sync can delete all MeetWiki data from your iCloud</td>
 <td data-h="Where the content goes">Your own iCloud. The developer cannot access it</td>
 </tr>
 <tr>
 <td data-h="
 
 Feature">Exchange folder for the Mac</td>
-<td data-h="What MeetWiki does">“Send to Mac via iCloud After Notes Are Generated” (Settings &gt; Files &amp; Mac, on by default): after a meeting's notes are done, a package of that meeting is put into iCloud Drive › MeetWiki › From iPhone for MeetWiki on your Mac. By default it holds text and the original files of documents only; “Include recordings, video and screenshots” is off by default</td>
+<td data-h="What MeetWiki does">“Send to Mac via iCloud After Notes Are Generated” (Settings &gt; Files &amp; Mac, on by default; not used while iCloud Sync is on): after a meeting's notes are done, a package of that meeting is put into iCloud Drive › MeetWiki › From iPhone for MeetWiki on your Mac. By default it holds text and the original files of documents only; “Include recordings, video and screenshots” is off by default</td>
 <td data-h="Where the content goes">Your own iCloud Drive</td>
 </tr>
 <tr>
